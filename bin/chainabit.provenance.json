@@ -2,14 +2,14 @@
   "schema": 1,
   "bundle": {
     "file": "chainabit.cjs",
-    "sha256": "0eff03575cbe0f96cda49f73b0fad67ec7cb3d66d7752e3f12f32f4deda8fccc"
+    "sha256": "2182182b044c713dcfaaab266ae30d066925d5cc6aa631e3433486d2b4061dd3"
   },
   "apiSource": {
-    "sha": "31d074c984ce2fd5597d02a679dc279cb6a626f4",
+    "sha": "48036808f8cc5b1ec77a1933f5ee347a87054d2f",
     "dirty": false
   },
   "cliApiProtocol": {
-    "speaks": 18,
+    "speaks": 20,
     "requires": 1,
     "digests": {
       "1": "fdffb81582d535f625cf30e43fd01d2ab3fa12c1da5e6a9a0782c039473e88c0",
@@ -29,7 +29,9 @@
       "15": "f75d5430fd2abd8852f42edf812049396ac465c22341671a8d0bc74e73bfe7f6",
       "16": "5dd6434f532787834efe78293ecb55f15aa33d6d5869766fa1e223872891cbbd",
       "17": "d38845cee0f399e8bb378f8ddd6a0ac0bb125f2c5e0d3ef1b4f2956ad020e441",
-      "18": "769323a05aaf682b99791d7ac11bfa498e011c4ebdd838919fe1b3c2e2c75212"
+      "18": "769323a05aaf682b99791d7ac11bfa498e011c4ebdd838919fe1b3c2e2c75212",
+      "19": "fe0fa8e65ffbf745908fd366e6709805935d756c1d5438c44b70d9a971a094ca",
+      "20": "fec8ffbda4aefe7cc4d883860ee477cbf234d7d1817d083c1cd7c9c2432b6272"
     }
   }
 }
