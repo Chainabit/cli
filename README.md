@@ -4,11 +4,45 @@ The official Chainabit CLI — a terminal control plane for workspaces, chains, 
 
 ## Installation
 
+Requires Node.js ≥ 20.
+
+### Windows 10 and 11 (recommended: no admin, no PATH editing)
+
+Open Windows PowerShell and run:
+
+```powershell
+irm https://raw.githubusercontent.com/Chainabit/cli/main/install.ps1 | iex
+```
+
+It installs for your user only, adds one folder to your user `Path`, and checks
+itself with `chainabit --version`. Then open a **new** terminal window (an
+already open window keeps the old `Path`) and run `chainabit --version`.
+
+- It needs Node.js 20 or newer (`winget install OpenJS.NodeJS.LTS`, or
+  <https://nodejs.org>). It stops with a clear message if Node.js is missing or
+  too old.
+- It uses `.cmd` launchers, so PowerShell's execution policy (`Restricted` is
+  the Windows 10 default) cannot block `chainabit`.
+- Specific version: `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Chainabit/cli/main/install.ps1))) -Version 2.3.0`
+- Remove it again: `& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Chainabit/cli/main/install.ps1))) -Uninstall`
+  (your login in `~\.chainabit` is kept).
+- Running a downloaded `install.ps1` file under the `Restricted` policy is
+  refused by PowerShell itself; use the one-liner above, or
+  `powershell -ExecutionPolicy Bypass -File .\install.ps1`.
+- Windows 8.1 and older cannot run Node.js 20 and are not supported.
+
+Something not working? `chainabit doctor` prints an "Install check" line that
+says exactly what to do.
+
+### macOS, Linux, or Windows with npm already set up
+
 ```bash
 npm install -g @chainabit/cli
 ```
 
-Requires Node.js ≥ 20.
+On Windows, if PowerShell says `chainabit` is not recognized, the npm global
+folder (`npm prefix -g`) is not on your `Path`, or you opened the window before
+installing. Use the Windows installer above instead.
 
 ## Quick start
 
@@ -109,8 +143,14 @@ history can be reviewed offline after its scope has been established online.
 
 Closing the CLI preserves the current conversation. `/retry` reconnects the last
 execution using its original identity. Sending another message first reconciles
-an interrupted turn. During a running turn, the first Ctrl+C requests cancellation;
-a second Ctrl+C exits. A closed connection may leave server work running, so
+an interrupted turn. While a command is running on your computer, one Esc or
+Ctrl+C stops that command (its whole process tree) and the turn goes on, with
+what the command printed so far as its result; a second press within one and a
+half seconds cancels the turn. With no command running, the first Ctrl+C
+requests cancellation and a second Ctrl+C exits. A command on your computer has
+no time limit: only your stop ends it, never a lost connection. A result that
+cannot be delivered because the connection is down is kept on disk and delivered
+when it is back, also after a restart. A closed connection may leave server work running, so
 reconnect before retrying to reconcile the server execution state.
 
 History stays until you delete it:
