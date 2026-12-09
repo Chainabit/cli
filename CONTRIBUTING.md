@@ -47,6 +47,20 @@ The npm version is computed from commit types, so the type must say what changed
 - A breaking change (`!` or `BREAKING CHANGE`) is a major release and needs `Breaking-approved-by: <name>`.
 - Every other commit is a Conventional Commit with a known type.
 
+## Workflow (GitHub Flow)
+
+`main` is the only long-lived branch. There is no `development` branch.
+
+1. Branch from the latest `main`: `git fetch origin && git switch -c <type>/<short-description> origin/main`
+   (`<type>` is a Conventional Commit type such as `feat`, `fix`, `docs` or `chore`).
+2. Commit in small steps. Update your branch with `git fetch origin && git rebase origin/main`; do not merge
+   `main` into it.
+3. Open a pull request into `main`. Its title must be a Conventional Commit (`docs: fix the quickstart`), and
+   its description should say `Closes #<issue>`.
+4. After CI is green a maintainer merges with **Squash and merge**. Your branch is deleted automatically.
+
+A merge to `main` can publish a release: the pull request title decides the version (`fix:` patch, `feat:` minor), and a documentation-only change (`docs:`, `chore:`) never releases.
+
 ## Documentation contributions
 
 The user-facing documentation lives in the [chainabit-org/docs](https://github.com/chainabit/docs) repository and accepts pull requests. README fixes in this repository are also welcome.

@@ -1,0 +1,28 @@
+"area:bundle":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "bin/**"
+"area:docs":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "README.md"
+          - "CONTRIBUTING.md"
+          - "SECURITY.md"
+          - "CHANGELOG.md"
+          - "CODE_OF_CONDUCT.md"
+          - "AGENTS.md"
+"area:release":
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".releaserc.json"
+          - "scripts/**"
+          - "package.json"
+          - "test/**"
+"area:acceptance":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "acceptance/**"
+"area:ci":
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
