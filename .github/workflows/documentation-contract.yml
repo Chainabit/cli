@@ -19,8 +19,8 @@ jobs:
     name: CLI command reference coverage
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 20
       - name: Install only CLI runtime dependencies
@@ -52,7 +52,7 @@ jobs:
             if printf '%s\n' "$heads" | awk '{print $2}' | grep -qxF "refs/heads/$REVIEW_BRANCH"; then ref="$REVIEW_BRANCH"; fi
           fi
           echo "DOCS_REFERENCE_REF=$ref" >> "$GITHUB_ENV"
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Chainabit/docs
           ssh-key: ${{ secrets.DOCS_REFERENCE_SSH_KEY }}
