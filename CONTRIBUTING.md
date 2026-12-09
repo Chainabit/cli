@@ -47,6 +47,10 @@ The npm version is computed from commit types, so the type must say what changed
 - A breaking change (`!` or `BREAKING CHANGE`) is a major release and needs `Breaking-approved-by: <name>`.
 - Every other commit is a Conventional Commit with a known type.
 
+## Branches and history
+
+History is linear. `development` receives pull requests merged with **Squash and merge** (the pull request title is a Conventional Commit), and is promoted to `main` by fast-forward so every release commit stays individually visible to the release tooling. Never squash into `main` and never use "Rebase and merge" there. Keep a branch current with `git fetch origin && git rebase origin/development`; do not merge `development` or `main` into it.
+
 ## Documentation contributions
 
 The user-facing documentation lives in the [chainabit-org/docs](https://github.com/chainabit/docs) repository and accepts pull requests. README fixes in this repository are also welcome.
