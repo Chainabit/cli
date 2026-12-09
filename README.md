@@ -247,4 +247,4 @@ An older API produces an upgrade error; it does not silently create a cloud chat
 
 ## License
 
-See [chainabit.com/legal](https://chainabit.com/legal) for terms of service.
+Use of the CLI is subject to the Chainabit [Terms of Use](https://chainabit.com/policies/terms) and [Privacy Policy](https://chainabit.com/policies/privacy).
