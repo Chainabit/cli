@@ -1,6 +1,43 @@
 # @chainabit/cli
 
+[![npm](https://img.shields.io/npm/v/@chainabit/cli?color=489779&label=npm)](https://www.npmjs.com/package/@chainabit/cli)
+[![node](https://img.shields.io/node/v/@chainabit/cli?color=489779)](https://nodejs.org)
+[![docs](https://img.shields.io/badge/docs-docs.chainabit.com-489779)](https://docs.chainabit.com/en/cli)
+
 The official Chainabit CLI — a terminal control plane for workspaces, chains, AI, and connectors.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Chainabit/cli/main/public/chainabit-shell.gif" alt="The chainabit interactive shell: Chao checks the workspace for open tasks with a tool call and answers" width="900">
+</p>
+
+Run `chainabit` to open the interactive shell and work with Chao, the Chainabit AI,
+in your terminal: it reads your workspace, runs tools, and, in a folder you trust,
+works with files and programs on your computer after asking you first. Every
+other command works the same from a script, with `--json` for machine-readable
+output.
+
+- **Documentation:** [docs.chainabit.com/en/cli](https://docs.chainabit.com/en/cli)
+- **Command reference:** [docs.chainabit.com/en/cli/reference](https://docs.chainabit.com/en/cli/reference)
+- **Installation guide:** [docs.chainabit.com/en/cli/installation](https://docs.chainabit.com/en/cli/installation)
+- **Local tools, trust and permissions:** [docs.chainabit.com/en/cli/permissions](https://docs.chainabit.com/en/cli/permissions)
+
+## What you can do
+
+- **Talk to Chao in your terminal.** The interactive shell streams the answer, shows
+  each tool call as it runs, and keeps the conversation on this computer so you can
+  resume it later (`chainabit resume --last`).
+- **Let Chao work in your folders, safely.** Local tools read, write and run programs
+  only in folders you trust (`/trust` or `chainabit trust`), inside the operating
+  system's sandbox, and ask before they change a file or run a program. Choose how
+  much is asked with the permission modes (`/permissions`, Shift+Tab to cycle).
+- **Manage your work.** List and update Bits, chains, long-term objectives, the
+  agenda and kanban boards, and search everything in a workspace.
+- **Automate.** Run any command from CI with a scoped API key and `--json`.
+- **Connect your tools.** Install connectors and set up MCP tool connections.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Chainabit/cli/main/public/chainabit-commands.gif" alt="chainabit workspace list, chainy list and bits list in a terminal" width="720">
+</p>
 
 ## Installation
 
@@ -62,21 +99,47 @@ chainabit chao --message "Summarize my progress this week"
 
 ## Command groups
 
-| Group          | Description                                           |
-| -------------- | ----------------------------------------------------- |
-| `auth`         | Login, logout, tokens, API keys, device flow          |
-| `workspace`    | Pin workspace context, list workspaces                |
-| `account`      | Account profile and settings                          |
-| `wallet`       | Wallet management                                     |
-| `chainy`       | Chain and workflow management — list, create, manage  |
-| `chain`        | Executable workflows — list, get, create, run, delete |
-| `bit`          | Executable atomic tasks used independently or in Chains |
-| `contribution` | Contribution tracking and history                     |
-| `ai`           | Chat with Chao inline                                 |
-| `chao`         | Streaming AI chat with verbose agent phases           |
-| `connectors`   | Install, authenticate, and execute connectors         |
+| Group | Description |
+| --- | --- |
+| `auth` | Sign in and out, device approvals, API keys |
+| `workspace` | Pin and manage the workspace context |
+| `account`, `invitation` | Account access, members and invitations |
+| `wallet`, `billing`, `referrals`, `rewards` | Credits, billing and referrals |
+| `search <query>` | Search sessions, storage, tasks, projects, chains, agents, memories, the calendar and attachments |
+| `bit` / `bits` | Bits, the executable atomic tasks |
+| `chain` | Executable workflows |
+| `chainy` | Long-term objectives and progress |
+| `agenda`, `kanban` | Your Bit agenda and kanban boards |
+| `work` | Send tasks to your own computers and follow them |
+| `file`, `share`, `memory`, `artifact` | Workspace files, share links, cloud memories and artifacts |
+| `ai`, `chao` | Chat with Chao inline or streaming |
+| `code <instruction>` | Local coding assistant for your working directory |
+| `sessions`, `resume` | Local conversation history |
+| `trust [folder]` | Trust a folder so local tools may work in it, or stop trusting it |
+| `doctor` | Inspect local execution isolation and security posture |
+| `connectors`, `mcp` | Connectors and MCP tool connections |
+| `skills`, `plugins`, `agents` | Skills, plugins and agents, in the cloud and on this computer |
+| `approvals`, `notifications`, `status` | Pending approvals, notifications and service status |
+| `contribution`, `twin` | Contribution activity and your personal Twin |
+| `config` | Account rules for the CLI |
+| `update` | Check for and install the latest CLI version |
 
-Add `--help` to any command or subcommand for detailed usage and examples.
+Add `--help` to any command or subcommand for detailed usage and examples, or see
+the full [command reference](https://docs.chainabit.com/en/cli/reference).
+
+## The interactive shell
+
+`chainabit` with no command opens the shell. Type a message, or:
+
+| Input | What it does |
+| --- | --- |
+| `/` | Opens the command palette (`/help` lists every command) |
+| `/trust` | Trust this folder so local tools may work here |
+| `/permissions` | Permission modes and local tool rules |
+| `/model`, `/config` | Choose the model; settings, usage and profile |
+| `!<command>` | Runs a command in your own shell |
+| Shift+Tab | Cycles the permission mode |
+| Esc / Ctrl+C | Stops a running command or cancels the reply (see below) |
 
 ## Global flags
 
