@@ -1,20 +1,24 @@
 <!--
-  ⚠️ The Chainabit CLI source code is PRIVATE and lives in a separate repository.
-  This public repo accepts PRs only for documentation in this repo (README, etc.).
-  Code/behavior changes must be made in the private source repository.
+  The Chainabit CLI source code is PRIVATE and lives in a separate repository.
+  This public repo accepts pull requests only for documentation and repository metadata.
+  Code or behaviour changes are made in the private source repository.
 -->
 
-## What does this PR change?
+## Summary
 
-<!-- A clear description of the change. -->
+<!-- What does this change and why? One or two sentences. -->
 
-## Type of change
+## Related issue
 
-- [ ] Documentation / README fix in this repository
-- [ ] Issue template / repo metadata
-- [ ] Other (please describe)
+Closes #<!-- issue number; use "Refs #n" if the issue should stay open -->
+
+## How was this verified?
+
+<!-- Commands you ran and what you saw. -->
 
 ## Checklist
 
-- [ ] This PR does **not** attempt to modify CLI behavior or source code
-- [ ] I have not included any tokens, secrets, or private information
+- [ ] The PR title is a Conventional Commit (`feat: ...`, `fix: ...`, `docs: ...`); it becomes the squash commit
+- [ ] The branch is rebased on the latest `main` (no merge commits)
+- [ ] This PR does **not** change CLI behaviour or source code
+- [ ] No tokens, secrets, private paths or customer data in the diff, screenshots or logs

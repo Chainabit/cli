@@ -245,6 +245,10 @@ chainabit sessions import <cloud-session-id>
 Local chat requires an API version supporting local conversation executions.
 An older API produces an upgrade error; it does not silently create a cloud chat.
 
+## Contributing
+
+The CLI source is private, so this repository accepts documentation and metadata pull requests only. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and [SECURITY.md](SECURITY.md) to report a vulnerability.
+
 ## License
 
 Use of the CLI is subject to the Chainabit [Terms of Use](https://chainabit.com/policies/terms) and [Privacy Policy](https://chainabit.com/policies/privacy).

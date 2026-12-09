@@ -2,9 +2,9 @@ name: Public command documentation
 
 on:
   push:
-    branches: [main, development]
+    branches: [main]
   pull_request:
-    branches: [main, development]
+    branches: [main]
   workflow_dispatch:
   workflow_call:
     secrets:
@@ -39,8 +39,8 @@ jobs:
           case "$REVIEW_BRANCH" in
             *$'\n'*|*$'\r'*) echo '::error::Invalid documentation review branch'; exit 1 ;;
           esac
-          ref=development
-          if printf '%s' "$REVIEW_BRANCH" | grep -Eq '^(feature|fix|refactor|hotfix)/'; then
+          ref=main
+          if printf '%s' "$REVIEW_BRANCH" | grep -Eq '^(feat|feature|fix|refactor|perf|docs|chore|hotfix)/'; then
             dir="$(mktemp -d)"
             trap 'rm -rf "$dir"' EXIT
             ( umask 077; printf '%s\n' "$DOCS_REFERENCE_SSH_KEY" > "$dir/key" )
@@ -61,7 +61,7 @@ jobs:
           persist-credentials: false
       - name: Require reviewed syntax and bilingual documentation
         # This job runs before semantic-release assigns/publishes a version,
-        # including on main. Check the reviewed candidate against development;
+        # including on main. Check the reviewed candidate against the docs main branch;
         # the docs workflow separately verifies the actual npm stable release.
         working-directory: .reference-docs
         run: node scripts/sync-cli-reference.mjs --check --cli ../bin/chainabit.cjs --edition development --output "$RUNNER_TEMP/cli-reference.json"

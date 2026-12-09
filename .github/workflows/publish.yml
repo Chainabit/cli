@@ -20,7 +20,7 @@ name: Release
 # The command tests, distribution safety check, and smoke test run BEFORE
 # semantic-release, so a bad sync from the private source repo (see
 # chainabit-api's release-cli.yml, which pushes the built bin/chainabit.cjs to
-# this repo's main/development branch) fails loudly here instead of ever
+# this repo's main branch) fails loudly here instead of ever
 # reaching npm.
 #
 # The release gate (release-gate.yml, scripts/release-gate.mjs) refuses a bundle
