@@ -56,6 +56,7 @@ no separate branching document: this section is the whole policy.
 Every push to `main` runs `publish.yml`: the command tests, the distribution safety check, the release gate
 and the documentation contract, then semantic-release. The commit type decides the version: `fix` and `perf`
 are a patch, `feat` a minor, `!` or `BREAKING CHANGE` a major; `docs`, `chore`, `test`, `ci`, `build` and
-`refactor` never release. A commit that changes `bin/chainabit.cjs` must be `fix`, `perf` or `feat`
+`refactor` never release. Owner policy: every bundle release is `fix:` (patch), also for a new command or flag;
+`feat:` and `!` are not used. A commit that changes `bin/chainabit.cjs` must be `fix`, `perf` or `feat`
 (`scripts/check-release-typing.mjs`, enforced on every pull request), so the PR title has to say what changed.
 Do not run `release` by hand for routine releases.
