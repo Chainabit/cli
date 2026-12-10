@@ -41,9 +41,10 @@ Use the [feature request template](https://github.com/chainabit/cli/issues/new?t
 The npm version is computed from commit types, so the type must say what changed
 (`scripts/check-release-typing.mjs`, enforced on every pull request and before every release):
 
-- A commit that changes `bin/chainabit.cjs` is `fix:` (patch) unless it adds a user-visible
-  capability: then `feat:` (minor) with a `Feature: <what is new>` footer. It always carries a
-  `Release-note: <what a user sees>` footer. `chore:`/`docs:`/`test:`/`ci:` cannot change the bundle.
+- A commit that changes `bin/chainabit.cjs` is `fix:` (patch) and carries a `Release-note: <what a user sees>`
+  footer, also when it adds a command or flag: the project raises the version in the smallest step only, so
+  `feat:` (minor, which would also need a `Feature: <what is new>` footer) is not used.
+  `chore:`/`docs:`/`test:`/`ci:` cannot change the bundle.
 - A breaking change (`!` or `BREAKING CHANGE`) is a major release and needs `Breaking-approved-by: <name>`.
 - Every other commit is a Conventional Commit with a known type.
 
