@@ -80,14 +80,18 @@ curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh
 ```
 
 It installs for your user only, writes two launchers (`chainabit` and `cb`) into
-`~/.local/bin`, and checks itself with `chainabit --version`. It never uses sudo,
-never edits your shell startup files and never touches `~/.chainabit` (your login).
+`~/.local/bin`, and checks itself with `chainabit --version`. It never uses sudo and
+never touches `~/.chainabit` (your login).
 
 - It needs Node.js 20 or newer. It stops with a clear message if Node.js is missing or too old.
 - It refuses to run as root: root-owned files would stop your own account from running or updating the CLI.
-- If `~/.local/bin` is not on your `PATH`, it prints the one line to add.
-- If another `chainabit` earlier on your `PATH` would run instead (and says whether it even starts),
-  it tells you which file and how to fix it.
+- It makes new terminals run this install first. When `~/.local/bin` is not on your `PATH`, or another
+  `chainabit` earlier on your `PATH` would run instead (it says which file, and whether that one even
+  starts), it adds one marked block to your shell startup file (`~/.profile`, `~/.bashrc` or `~/.zshrc`)
+  that puts `~/.local/bin` first. Open a new terminal afterwards. `--no-modify-path` skips this and prints
+  the line instead; `--uninstall` removes the block again.
+- The launchers use the Node.js on your `PATH` when it is 20 or newer, and otherwise the Node.js the
+  installer ran with.
 - Specific version: `curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh -s -- --version 2.4.8`
 - Remove it again: `curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh -s -- --uninstall`
   (your login in `~/.chainabit` is kept).
