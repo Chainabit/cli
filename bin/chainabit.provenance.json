@@ -2,10 +2,10 @@
   "schema": 1,
   "bundle": {
     "file": "chainabit.cjs",
-    "sha256": "8d5b98d83acd988dd50c859cd037ea90cdfe033686306a4999ffd56032fa6c5d"
+    "sha256": "7016cf09f8f554c609e698395424e66bfa262990632bc04b0de9dd77e224c1e5"
   },
   "apiSource": {
-    "sha": "32a99f507d7aee44fb46ff52782321de1d61ed60",
+    "sha": "b3bcd0e10ceec6cd180bac6d58dddc43c17c364a",
     "dirty": false
   },
   "cliApiProtocol": {
