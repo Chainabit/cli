@@ -1,6 +1,6 @@
 {
   "name": "@chainabit/cli",
-  "version": "2.4.5",
+  "version": "2.4.6",
   "description": "Chainabit CLI — the terminal control plane for workspaces, AI, connectors, and automation",
   "type": "commonjs",
   "bin": {
