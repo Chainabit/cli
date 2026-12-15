@@ -71,11 +71,35 @@ already open window keeps the old `Path`) and run `chainabit --version`.
 Something not working? `chainabit doctor` prints an "Install check" line that
 says exactly what to do.
 
-### macOS, Linux, or Windows with npm already set up
+### macOS and Linux (recommended: no sudo)
+
+Open a terminal as your normal user and run:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh
+```
+
+It installs for your user only, writes two launchers (`chainabit` and `cb`) into
+`~/.local/bin`, and checks itself with `chainabit --version`. It never uses sudo,
+never edits your shell startup files and never touches `~/.chainabit` (your login).
+
+- It needs Node.js 20 or newer. It stops with a clear message if Node.js is missing or too old.
+- It refuses to run as root: root-owned files would stop your own account from running or updating the CLI.
+- If `~/.local/bin` is not on your `PATH`, it prints the one line to add.
+- If another `chainabit` earlier on your `PATH` would run instead (and says whether it even starts),
+  it tells you which file and how to fix it.
+- Specific version: `curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh -s -- --version 2.4.8`
+- Remove it again: `curl -fsSL https://raw.githubusercontent.com/Chainabit/cli/main/install.sh | sh -s -- --uninstall`
+  (your login in `~/.chainabit` is kept).
+
+### Any system with npm already set up
 
 ```bash
 npm install -g @chainabit/cli
 ```
+
+On Linux this needs write access to npm's global folder (`npm prefix -g`); if npm answers `EACCES`, use the
+installer above instead of `sudo`.
 
 On Windows, if PowerShell says `chainabit` is not recognized, the npm global
 folder (`npm prefix -g`) is not on your `Path`, or you opened the window before

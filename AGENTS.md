@@ -17,7 +17,7 @@ Follow the workspace root contract (`../AGENTS.MD`) first; this file overrides i
 | `test/` | `node:test` suites for the command inventory, behaviour contracts, release typing and gate |
 | `acceptance/` | Acceptance receipts and screenshots (evidence, not source) |
 | `.releaserc.json`, `CHANGELOG.md` | semantic-release configuration and its generated changelog |
-| `install.ps1` | Windows installer, served from `main` |
+| `install.ps1`, `install.sh` | Windows and macOS/Linux installers, served from `main` |
 
 ## Verify
 
