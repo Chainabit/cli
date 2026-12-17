@@ -2,14 +2,14 @@
   "schema": 1,
   "bundle": {
     "file": "chainabit.cjs",
-    "sha256": "ad2be3022fd7663ba5e0fd644988143e074e21b143350a044f620d85a705f560"
+    "sha256": "39ea4325698aba72245634db7a14552bcee5e795bf5c81df6a0c3d535dd67823"
   },
   "apiSource": {
-    "sha": "e984efec6c34fe1b38ef4c6de235be929321f8dc",
+    "sha": "bd2097deea4b9be0610360158211086002f2460c",
     "dirty": false
   },
   "cliApiProtocol": {
-    "speaks": 22,
+    "speaks": 23,
     "requires": 1,
     "digests": {
       "1": "fdffb81582d535f625cf30e43fd01d2ab3fa12c1da5e6a9a0782c039473e88c0",
@@ -33,7 +33,8 @@
       "19": "fe0fa8e65ffbf745908fd366e6709805935d756c1d5438c44b70d9a971a094ca",
       "20": "fec8ffbda4aefe7cc4d883860ee477cbf234d7d1817d083c1cd7c9c2432b6272",
       "21": "9605de77dbbf7463c157deab199b554345e7863fcf029e56a37ba82d79312dc4",
-      "22": "3beca09dfe28c0aa39df9be03d6a6a06ba604190894f29f53db3d9e696aa2c0a"
+      "22": "3beca09dfe28c0aa39df9be03d6a6a06ba604190894f29f53db3d9e696aa2c0a",
+      "23": "f86a923a63fea863b0833410583d8e9dcf50394b5ac18c216849e2b5341fc3bf"
     }
   }
 }
