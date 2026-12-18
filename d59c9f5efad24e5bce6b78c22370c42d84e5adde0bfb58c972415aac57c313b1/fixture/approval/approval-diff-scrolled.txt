@@ -1,0 +1,32 @@
+█▀█▄█▀█  chainabit  v2.1.0  Workspace Shop · ! APPROVAL
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Tune app.js, then the notes, then the logo
+
+│ Step 1: patch app.js in two places. You will deny it.
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Edit file
+     3   const value03 = 3;
+     4   const value04 = 4;
+     5  -const value05 = 5;   
+     5  +const value05 = 500; 
+     6   const value06 = 6;
+     7   const value07 = 7;
+     8   const value08 = 8;
+    …
+    42   const value42 = 42;
+    43   const value43 = 43;
+    44   const value44 = 44;
+    45  -const value45 = 45;  
+    45  +const value45 = 4500;
+    46   const value46 = 46;
+    47   const value47 = 47;
+    48   const value48 = 48;
+    ↑ 2 more lines
+  In /private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-approvals-C9T8vf/shop
+
+Do you want to proceed?
+❯ 1. Allow once                                                                                              
+  2. Yes, always for this file in this folder
+  3. Deny
+Esc to deny · ↑↓ choose · PgUp/PgDn scroll · Enter confirm · 1–3 answer · Expires in 1m 57s

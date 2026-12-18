@@ -1,0 +1,109 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "wheel-back",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:22:58.335Z",
+  "sinceSessionStartMs": 60100,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 2,
+    "y": 38
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "██████  ██████   chainabit  v2.4.16",
+    "██  ██████  ██   Hello, CLI",
+    "██████  ██████   ● READY · Chao connected",
+    "Workspace Default Workspace",
+    "AI        Chainabit · Model Chao default",
+    "Reasoning basic",
+    "Session   ff91ae40 · 0 bits today · ↓ 16 tokens",
+    "Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "       F2               Reopen a pending question or approval",
+    "       F3               Focus notification actions; Esc returns to your draft",
+    "       Esc              Cancel active chat/shell (a running command is stopped first); when idle,",
+    "       close the palette, then clear the draft",
+    "       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear",
+    "       the draft, twice to exit",
+    "       Ctrl+D           Exit on an empty draft",
+    "",
+    "/inbox                                                                                             ",
+    "",
+    "/memory                                                                                            ",
+    "",
+    "/files                                                                                             ",
+    "",
+    "/share                                                                                             ",
+    "",
+    "/model                                                                                             ",
+    "",
+    "/mode                                                                                              ",
+    "",
+    "/sessions                                                                                          ",
+    "",
+    "/usage                                                                                             ",
+    "",
+    "/config                                                                                            ",
+    "",
+    "/update                                                                                            ",
+    "  ⎿  Already up to date (v2.4.16).",
+    "! Warning: Approvals waiting: 4 Inbox · Dismiss · F3",
+    "› Tip: ? lists the keyboard shortcuts; /help lists every command.",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "· Ask before edits · Shift+Tab to cycle"
+  ],
+  "visibleTextSha256": "5d53340980343ca8140d7aa40bc40eb5ff13cd9975e2df737c855a5162e6dfda",
+  "pngSha256": "8d3362e2b0fc29af3cabe98e33736c0499527a0bd40ff871c80b14dedf105bcd",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "scrolling back returns to the latest screen",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "wheel-back.png",
+    "text": "wheel-back.txt"
+  }
+}

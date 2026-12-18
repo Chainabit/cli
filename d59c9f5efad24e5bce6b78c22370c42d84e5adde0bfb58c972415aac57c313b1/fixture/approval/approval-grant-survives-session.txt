@@ -1,0 +1,32 @@
+███ ███  chainabit  v2.1.0  Workspace Shop · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session evidence · Folder …fcp5ydfmsb6400000gn/T/chainabit-approvals-C9T8vf/shop
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│ [2] app.js changed after Allow once: true
+│ Step 3: another patch to app.js. You will always allow this file.
+● Edited app.js
+
+│ [3] grants stored for app.js: app.js
+│ Step 4: a further patch to app.js. Nobody should be asked.
+● Edited app.js
+
+│ [4] app.js changed without a card: true
+│ Step 5: a patch to notes.md. It must ask again. You will deny it.
+● Edit notes.md · not applied
+  └ You did not approve this operation.
+
+│ [5] notes.md unchanged after Deny: true
+│ Step 6: replace logo.bin. No diff can be shown. You will deny it.
+● Write logo.bin · not applied
+  └ You did not approve this operation.
+
+│ [6] logo.bin unchanged: true
+│ Step 7: a NEW session patches app.js. The stored grant applies.
+● Edited app.js · ctrl+o to expand
+
+│ [7] app.js changed in a new session without a card: true
+│ Done: every approval was answered on the real card.
+─ shop: /private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-approvals-C9T8vf/shop ────────────
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

@@ -1,0 +1,114 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "mode",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:29.825Z",
+  "sinceSessionStartMs": 27444,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 2,
+    "y": 38
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY",
+    "█ ███ █  AI Chainabit · Model Chao default · Reasoning basic",
+    "███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "       Alt+B / Alt+F    Move word left / right",
+    "       Alt+D / Alt+⌫    Delete word forward / backward",
+    "       PgUp / PgDn      Scroll the conversation; End returns to the bottom",
+    "       F2               Reopen a pending question or approval",
+    "       F3               Focus notification actions; Esc returns to your draft",
+    "       Esc              Cancel active chat/shell (a running command is stopped first); when idle,",
+    "       close the palette, then clear the draft",
+    "       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear",
+    "       the draft, twice to exit",
+    "       Ctrl+D           Exit on an empty draft",
+    "",
+    "/inbox                                                                                             ",
+    "",
+    "/memory                                                                                            ",
+    "",
+    "/files                                                                                             ",
+    "",
+    "/share                                                                                             ",
+    "",
+    "/model                                                                                             ",
+    "",
+    "/mode                                                                                              ",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "● Permission mode",
+    "❯ Plan                                                                                             ",
+    "  Chao plans first; nothing changes",
+    "  Ask before edits",
+    "  Current · You approve each change",
+    "  Auto approve",
+    "  Safety and permission rules still apply",
+    "  Bypass All",
+    "  This folder, this session; deletions still ask",
+    "1/4 · type to filter",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "› Type to filter",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "↑↓ select · type to filter · Enter choose · Esc back"
+  ],
+  "visibleTextSha256": "a8c95b66aaac388edc123d7bbbf20924a4842585fd196fb49bc8173d5391959b",
+  "pngSha256": "a043bd8bde4fcc0fc3da2b881f60d0126a2e6692e63f12448517334cd4dd7389",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "/mode changes the screen",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "the permission modes are shown",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "mode.png",
+    "text": "mode.txt"
+  }
+}

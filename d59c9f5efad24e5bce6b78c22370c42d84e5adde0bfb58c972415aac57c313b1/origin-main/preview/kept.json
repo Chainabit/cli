@@ -1,0 +1,109 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "kept",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:23:12.813Z",
+  "sinceSessionStartMs": 74578,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 2,
+    "y": 38
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "██████  ██████   chainabit  v2.4.16",
+    "██  ██████  ██   Hello, CLI",
+    "██████  ██████   ● READY · Chao connected",
+    "Workspace Default Workspace",
+    "AI        Chainabit · Model Chao default",
+    "Reasoning basic",
+    "Session   ff91ae40 · 0 bits today · ↓ 216 tokens",
+    "Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "",
+    "/sessions                                                                                          ",
+    "",
+    "/usage                                                                                             ",
+    "",
+    "/config                                                                                            ",
+    "",
+    "/update                                                                                            ",
+    "  ⎿  Already up to date (v2.4.16).",
+    "",
+    "● Acceptance preview notebook. Create a downloadable Chainabit cloud artifact named",
+    "  preview-notebook.md with one Markdown reading note.",
+    "● Write artifact · Approved. It can proceed. · 2.9s",
+    "● The reading notebook is ready.",
+    "",
+    "· An artifact was updated.",
+    "",
+    "· document",
+    "· Saved in Chainabit, not on this computer. Type /preview to open it.",
+    "",
+    "/preview                                                                                           ",
+    "  ⎿  Downloading the artifact…",
+    "     Saved a private copy:",
+    "     /tmp/cli-acceptance-2417/private/person-origin-main/config/state/previews/8a69704d-198d-4499-8",
+    "     28d-94b7bca93aec/024b69b7-c82a-41e1-a2fc-2fbea1037f22/preview-notebook.md",
+    "     Not opened. The copy stays at",
+    "     /tmp/cli-acceptance-2417/private/person-origin-main/config/state/previews/8a69704d-198d-4499-8",
+    "     28d-94b7bca93aec/024b69b7-c82a-41e1-a2fc-2fbea1037f22/preview-notebook.md.",
+    "! Warning: Approvals waiting: 4 Inbox · Dismiss · F3",
+    "› Tip: /model switches the model for your next message.",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "· Ask before edits · Shift+Tab to cycle"
+  ],
+  "visibleTextSha256": "fee12cdab28bc0b1cefdf2b5c8f4d37e5ee8b70872ff7a5a0f91c9d2c0690b5a",
+  "pngSha256": "ec2c44bf3e87f00fab198951fc0638ef89d14f1b55433b7353ebd717c1a95d0e",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the private copy is kept after declining",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "kept.png",
+    "text": "kept.txt"
+  }
+}

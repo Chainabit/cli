@@ -1,0 +1,32 @@
+█▀█▄█▀█  chainabit  v2.1.0  Workspace Shop · ! APPROVAL
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│ Step 2: the same patch again. You will allow it once.
+● Edited app.js
+
+│ [2] app.js changed after Allow once: true
+│ Step 3: another patch to app.js. You will always allow this file.
+● Edited app.js
+
+│ [3] grants stored for app.js: app.js
+│ Step 4: a further patch to app.js. Nobody should be asked.
+● Edited app.js
+
+│ [4] app.js changed without a card: true
+│ Step 5: a patch to notes.md. It must ask again. You will deny it.
+● Edit notes.md · not applied · ctrl+o to expand
+  └ You did not approve this operation.
+
+│ [5] notes.md unchanged after Deny: true
+│ Step 6: replace logo.bin. No diff can be shown. You will deny it.
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Replace file
+  └ logo.bin
+    No diff can be shown (not a plain text file). The verified result appears after it runs.
+  In /private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-approvals-C9T8vf/shop
+
+Do you want to proceed?
+❯ 1. Allow once                                                                                              
+  2. Yes, always for this file in this folder
+  3. Deny
+Esc to deny · ↑↓ choose · Enter confirm · 1–3 answer · Tab full diff · Expires in 1m 58s

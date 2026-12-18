@@ -1,0 +1,114 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "usage",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:22:45.164Z",
+  "sinceSessionStartMs": 46929,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 36,
+    "y": 37
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY",
+    "█ ███ █  AI Chainabit · Model Chao default · Reasoning basic",
+    "███ ███  Session ff91ae40 · 0 bits today · ↓ 16 tokens",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear",
+    "       the draft, twice to exit",
+    "       Ctrl+D           Exit on an empty draft",
+    "",
+    "/inbox                                                                                             ",
+    "",
+    "/memory                                                                                            ",
+    "",
+    "/files                                                                                             ",
+    "",
+    "/share                                                                                             ",
+    "",
+    "/model                                                                                             ",
+    "",
+    "/mode                                                                                              ",
+    "",
+    "/sessions                                                                                          ",
+    "",
+    "/usage                                                                                             ",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    " Settings   Usage   Profile   Status  ",
+    "",
+    "Chainer · active",
+    "",
+    "Your plan is charged to your wallet, so there are no usage windows to show.",
+    "",
+    "Credits remaining  0",
+    "",
+    "Recent activity",
+    "    b7f3a553-5622-41c1-bd45-  just now",
+    "     · waiting_user           1m ago",
+    "     · failed                 1m ago",
+    "    agents.run                1m ago",
+    "     · waiting_user           1m ago",
+    "",
+    "",
+    "←/→ to switch tabs · Esc to close"
+  ],
+  "visibleTextSha256": "8be8d45bafd630c97d86384f8d9ea365bb09e7189f861155ee6e324490911280",
+  "pngSha256": "8c1f7975990cccc36cd803924e0a5a5d2d18d90f02749d4f49f2f6da61ad9623",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "/usage changes the screen",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "usage is reported",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "usage.png",
+    "text": "usage.txt"
+  }
+}

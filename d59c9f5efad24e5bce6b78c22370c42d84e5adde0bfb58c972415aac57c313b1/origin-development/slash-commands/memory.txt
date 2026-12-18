@@ -1,0 +1,41 @@
+███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+       /help           Show available commands
+       /clear          Clear the screen
+       /exit           Quit
+       /quit           Quit
+     
+       ! <command>     Run a shell command
+     
+     Shortcuts:
+       ↑ / ↓            Navigate input history (choose in the / palette)
+       /                Show commands
+       ?                Show shortcuts
+       Shift+Tab        Cycle the mode: Plan, Ask before edits, Auto approve
+       Tab              Complete a command; with an empty draft, focus the next card
+       Ctrl+O           Expand or collapse the focused card (remap in /config)
+       Ctrl+A / Ctrl+E  Jump to line start / end
+       Alt+B / Alt+F    Move word left / right
+       Alt+D / Alt+⌫    Delete word forward / backward
+       PgUp / PgDn      Scroll the conversation; End returns to the bottom
+       F2               Reopen a pending question or approval
+       F3               Focus notification actions; Esc returns to your draft
+       Esc              Cancel active chat/shell (a running command is stopped first); when idle,
+       close the palette, then clear the draft
+       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear
+       the draft, twice to exit
+       Ctrl+D           Exit on an empty draft
+
+/inbox                                                                                             
+
+/memory                                                                                            
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Memories
+› Keep the blue folder for travel notes.
+  The green folder contains the reading list.
+  Search memories
+  Save a memory
+↑↓ select · Enter open · Esc back
+! Warning: Approvals waiting: 4

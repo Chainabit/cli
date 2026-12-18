@@ -1,0 +1,24 @@
+███ ███  chainabit  v2.4.16  Workspace CLI Runtime Fixture · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session 23afd17a · 0 bits today · ↓ 42 tokens
+───────────────────────────────────────────────────────────────────────────────
+● approve update
+● Files README.md · Decision recorded · 850ms
+● Approved change applied.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Info: Local tools are off: this folder is not trusted. Trust it w… Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+───────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

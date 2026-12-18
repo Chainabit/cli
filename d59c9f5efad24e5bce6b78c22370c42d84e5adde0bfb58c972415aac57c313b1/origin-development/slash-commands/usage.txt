@@ -1,0 +1,41 @@
+███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear
+       the draft, twice to exit
+       Ctrl+D           Exit on an empty draft
+
+/inbox                                                                                             
+
+/memory                                                                                            
+
+/files                                                                                             
+
+/share                                                                                             
+
+/model                                                                                             
+
+/mode                                                                                              
+
+/sessions                                                                                          
+
+/usage                                                                                             
+───────────────────────────────────────────────────────────────────────────────────────────────────
+ Settings   Usage   Profile   Status  
+
+Chainer · active
+
+Your plan is charged to your wallet, so there are no usage windows to show.
+
+Credits remaining  0
+
+Recent activity
+    f933ec55-be16-4e19-abb4-  just now
+     · waiting_user           just now
+     · waiting_user           just now
+     · failed                 just now
+     · waiting_user           just now
+
+
+←/→ to switch tabs · Esc to close

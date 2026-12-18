@@ -1,0 +1,124 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "restored",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:58.763Z",
+  "sinceSessionStartMs": 56382,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "normal",
+  "cursor": {
+    "x": 0,
+    "y": 2
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": false,
+    "insertMode": false,
+    "mouseTrackingMode": "none",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "Resume this conversation with:",
+    "  chainabit resume ee7768a7-d4c5-418b-b2c1-3e4684f533b4",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "visibleTextSha256": "77f16591d817426be400ee1915cc6b7e97138c5282b750dd9046738364ac7998",
+  "pngSha256": "dafe10d99223d47afd3037969dad2ab514fdaa414ef469d5a4ed66ccb8043d62",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the CLI exits cleanly",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "mouse reporting is off again",
+      "passed": true
+    },
+    {
+      "id": "assertion-3",
+      "description": "bracketed paste is off again",
+      "passed": true
+    },
+    {
+      "id": "assertion-4",
+      "description": "the cursor keys are back in normal mode",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-normal",
+      "description": "the shell has its normal screen buffer back",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "restored.png",
+    "text": "restored.txt"
+  }
+}

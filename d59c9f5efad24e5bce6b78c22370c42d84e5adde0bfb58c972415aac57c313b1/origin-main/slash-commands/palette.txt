@@ -1,0 +1,41 @@
+██████  ██████   chainabit  v2.4.16
+██  ██████  ██   Hello, CLI
+██████  ██████   ● READY · Chao connected
+Workspace Default Workspace
+AI        Chainabit · Model Chao default
+Reasoning basic
+Session   ff91ae40 · 0 bits today · ↓ 16 tokens
+Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● hola esto bien
+● This is the unscripted answer of the benchmark provider fake.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+› /resume  Resume a previous conversation                                                          
+  /sessions  List recent conversations
+  /new  Start a new conversation
+  /model  Choose a provider, then an available model
+  /mode  Choose the permission mode
+  /plan  Toggle Plan mode, plan a request, or review a ready plan
+  /effort  Set reasoning effort
+  /permissions  Inspect and manage effective tool permissions
+1 of 40 actions · Conversation · ↓ more
+! Warning: Approvals waiting: 4 Inbox · Dismiss · F3
+› /
+───────────────────────────────────────────────────────────────────────────────────────────────────
+↑↓ select · Tab complete · Enter accept · Esc close

@@ -1,0 +1,24 @@
+███ ███  chainabit  v2.4.16  Workspace CLI Runtime Fixture · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session 69b84f76 · 0 bits today · ↓ 42 tokens
+───────────────────────────────────────────────────────────────────────────────
+● remember the blue falcon
+● Completed safely. Unicode: 世界 · é · 👩‍💻. Your conversation remains intact.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Info: Local tools are off: this folder is not trusted. Trust it w… Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+───────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

@@ -1,0 +1,109 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "palette",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:22:20.373Z",
+  "sinceSessionStartMs": 22138,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 3,
+    "y": 38
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "██████  ██████   chainabit  v2.4.16",
+    "██  ██████  ██   Hello, CLI",
+    "██████  ██████   ● READY · Chao connected",
+    "Workspace Default Workspace",
+    "AI        Chainabit · Model Chao default",
+    "Reasoning basic",
+    "Session   ff91ae40 · 0 bits today · ↓ 16 tokens",
+    "Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "● hola esto bien",
+    "● This is the unscripted answer of the benchmark provider fake.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "› /resume  Resume a previous conversation                                                          ",
+    "  /sessions  List recent conversations",
+    "  /new  Start a new conversation",
+    "  /model  Choose a provider, then an available model",
+    "  /mode  Choose the permission mode",
+    "  /plan  Toggle Plan mode, plan a request, or review a ready plan",
+    "  /effort  Set reasoning effort",
+    "  /permissions  Inspect and manage effective tool permissions",
+    "1 of 40 actions · Conversation · ↓ more",
+    "! Warning: Approvals waiting: 4 Inbox · Dismiss · F3",
+    "› /",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "↑↓ select · Tab complete · Enter accept · Esc close"
+  ],
+  "visibleTextSha256": "badca3f11623fcc6ae858fdfdc55da21656be247f5601bddbf9d192c4451ea27",
+  "pngSha256": "77b501e0b493acc7ffe2e077ef493d152883483a589ddb62238c62927b887f0e",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the palette lists commands",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "palette.png",
+    "text": "palette.txt"
+  }
+}

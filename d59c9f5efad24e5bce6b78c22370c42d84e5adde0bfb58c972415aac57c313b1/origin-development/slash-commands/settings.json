@@ -1,0 +1,114 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "settings",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:37.572Z",
+  "sinceSessionStartMs": 35191,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 61,
+    "y": 40
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY",
+    "█ ███ █  AI Chainabit · Model Chao default · Reasoning basic",
+    "███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "/inbox                                                                                             ",
+    "",
+    "/memory                                                                                            ",
+    "",
+    "/files                                                                                             ",
+    "",
+    "/share                                                                                             ",
+    "",
+    "/model                                                                                             ",
+    "",
+    "/mode                                                                                              ",
+    "",
+    "/sessions                                                                                          ",
+    "",
+    "/usage                                                                                             ",
+    "",
+    "/config                                                                                            ",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    " Settings   Usage   Profile   Status  ",
+    "",
+    "╭─────────────────────────────────────────────────────────────────────────────────────────────────╮",
+    "│ ⌕ Search settings…                                                                              │",
+    "╰─────────────────────────────────────────────────────────────────────────────────────────────────╯",
+    "This device",
+    "❯ Permission mode                                                      Ask before edits · Last used",
+    "  Model                                                                      Chao default · Default",
+    "  Reasoning                                                                         Basic · Default",
+    "  Conversation sync                                                                         Local ›",
+    "  Local tool rules                                                                           View ›",
+    "  Command time limit                                                                     15 minutes",
+    "  Programs per command                                                                          256",
+    "  Open files per program                                                                       4096",
+    "  Run commands in the background                                                               true",
+    "↓ 19 more",
+    "",
+    "How Chao treats edits and tools, in the cloud and on this machine. Shift+Tab also changes it; the …",
+    "Enter/Space to change · / to search · ←/→ tabs · Esc to close"
+  ],
+  "visibleTextSha256": "4632a99a39f1b7cf3fdc20f2bc5af10284c8552a3768c7d235d9bbb1b16354db",
+  "pngSha256": "6c4a5b368a4b37a3875a18bd5cf03ecb32ea554a067f7be174f4dbc92436c291",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "/config changes the screen",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "settings are listed",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "settings.png",
+    "text": "settings.txt"
+  }
+}

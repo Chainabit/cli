@@ -1,0 +1,41 @@
+██████  ██████   chainabit  v2.4.16
+██  ██████  ██   Hello, CLI
+██████  ██████   ● READY · Chao connected
+Workspace Default Workspace
+AI        Chainabit · Model Chao default
+Reasoning basic
+Session   ff91ae40 · 0 bits today · ↓ 216 tokens
+Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main
+───────────────────────────────────────────────────────────────────────────────────────────────────
+
+/sessions                                                                                          
+
+/usage                                                                                             
+
+/config                                                                                            
+
+/update                                                                                            
+  ⎿  Already up to date (v2.4.16).
+
+● Acceptance preview notebook. Create a downloadable Chainabit cloud artifact named
+  preview-notebook.md with one Markdown reading note.
+● Write artifact · Approved. It can proceed. · 2.9s
+● The reading notebook is ready.
+
+· An artifact was updated.
+
+· document
+· Saved in Chainabit, not on this computer. Type /preview to open it.
+
+/preview                                                                                           
+  ⎿  Downloading the artifact…
+     Saved a private copy:
+     /tmp/cli-acceptance-2417/private/person-origin-main/config/state/previews/8a69704d-198d-4499-8
+     28d-94b7bca93aec/024b69b7-c82a-41e1-a2fc-2fbea1037f22/preview-notebook.md
+     Not opened. The copy stays at
+     /tmp/cli-acceptance-2417/private/person-origin-main/config/state/previews/8a69704d-198d-4499-8
+     28d-94b7bca93aec/024b69b7-c82a-41e1-a2fc-2fbea1037f22/preview-notebook.md.
+! Warning: Approvals waiting: 4 Inbox · Dismiss · F3
+› Tip: /model switches the model for your next message.
+───────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

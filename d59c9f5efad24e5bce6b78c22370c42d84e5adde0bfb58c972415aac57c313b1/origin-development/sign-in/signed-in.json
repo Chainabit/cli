@@ -1,0 +1,120 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "signed-in",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:00.771Z",
+  "sinceSessionStartMs": 2403,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui",
+    "auth",
+    "login",
+    "--email",
+    "cli-acceptance-ec65a189@example.test",
+    "--password-env",
+    "ACCEPTANCE_PASSWORD"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "normal",
+  "cursor": {
+    "x": 0,
+    "y": 2
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": false,
+    "insertMode": false,
+    "mouseTrackingMode": "none",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "✓ Logged in as cli-acceptance-ec65a189@example.test. Session saved in /tmp/cli-acceptance-2417/priva",
+    "te/person-origin-development/config/config.json.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "visibleTextSha256": "2cfb21ac98c12400b3904d5fbbd4406d63085d677acf5b214fde8ab18414c38d",
+  "pngSha256": "3ef075bfdb76aed66463bb29703cfe9abf115bdf52a9b4bb9450436be32c98bc",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the sign-in ended successfully",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "the screen names the account",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-normal",
+      "description": "the shell has its normal screen buffer back",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "signed-in.png",
+    "text": "signed-in.txt"
+  }
+}

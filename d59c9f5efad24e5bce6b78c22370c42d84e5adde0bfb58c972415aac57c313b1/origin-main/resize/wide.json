@@ -1,0 +1,109 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "wide",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:22:55.716Z",
+  "sinceSessionStartMs": 57481,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 120,
+    "rows": 36
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 2,
+    "y": 33
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "██████  ██████   chainabit  v2.4.16",
+    "██  ██████  ██   Hello, CLI",
+    "██████  ██████   ● READY · Chao connected",
+    "Workspace Default Workspace",
+    "AI        Chainabit · Model Chao default",
+    "Reasoning basic",
+    "Session   ff91ae40 · 0 bits today · ↓ 16 tokens",
+    "Folder    /private/tmp/cli-acceptance-2417/private/project-origin-main",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+    "       exit",
+    "       Ctrl+D           Exit on an empty draft",
+    "",
+    "/inbox                                                                                                                 ",
+    "",
+    "/memory                                                                                                                ",
+    "",
+    "/files                                                                                                                 ",
+    "",
+    "/share                                                                                                                 ",
+    "",
+    "/model                                                                                                                 ",
+    "",
+    "/mode                                                                                                                  ",
+    "",
+    "/sessions                                                                                                              ",
+    "",
+    "/usage                                                                                                                 ",
+    "",
+    "/config                                                                                                                ",
+    "",
+    "/update                                                                                                                ",
+    "  ⎿  Already up to date (v2.4.16).",
+    "! Warning: Approvals waiting: 4 Inbox · Dismiss · F3",
+    "› Tip: ? lists the keyboard shortcuts; /help lists every command.",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+    "· Ask before edits · Shift+Tab to cycle"
+  ],
+  "visibleTextSha256": "4e09806101ec7dda85665ec99e10bd96954403d628d230fd8aee60da2ff5796d",
+  "pngSha256": "f85c70be448857d315acdb931ab43c8983525973d8cc9398281bc4f0068a7845",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the composer is still on screen",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "the frame uses the new width",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "wide.png",
+    "text": "wide.txt"
+  }
+}

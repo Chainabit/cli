@@ -1,0 +1,28 @@
+chainabit · ● READY · CLI Runtime Fixture
+/memory                                                                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────
+Memories
+› Reading notes
+  Search memories
+  Save a memory
+↑↓ select · Enter open · Esc back
+! Warning: Approvals waiting: 1

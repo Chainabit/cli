@@ -1,0 +1,32 @@
+█▀█▄█▀█  chainabit  v2.1.0  Workspace Shop · ! APPROVAL
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Tune app.js, then the notes, then the logo
+
+│ Step 1: patch app.js in two places. You will deny it.
+● Edit app.js · not applied
+  └ You did not approve this operation.
+
+│ [1] app.js unchanged after Deny: true
+│ Step 2: the same patch again. You will allow it once.
+● Edited app.js · ctrl+o to expand
+
+│ [2] app.js changed after Allow once: true
+│ Step 3: another patch to app.js. You will always allow this file.
+
+
+
+
+
+
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Edit file
+  └ Edit · app.js · +1 −1
+  In /private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-approvals-C9T8vf/shop
+
+Do you want to proceed?
+❯ 1. Allow once                                                                                              
+  2. Yes, always for this file in this folder
+  3. Deny
+Read the request; keys answer it in a moment.

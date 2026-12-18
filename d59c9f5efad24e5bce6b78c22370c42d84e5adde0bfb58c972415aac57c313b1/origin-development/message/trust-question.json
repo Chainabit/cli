@@ -1,0 +1,109 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "trust-question",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:04.970Z",
+  "sinceSessionStartMs": 2589,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 37,
+    "y": 40
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY",
+    "█ ███ █  AI Chainabit · Model Chao default · Reasoning basic",
+    "███ ███  Session new · Folder …ceptance-2417/private/project-origin-development · 0 bits today",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "───────────────────────────────────────────────────────────────────────────────────────────────────",
+    "● Let Chao work in /private/tmp/cli-acceptance-2417/private/project-origin-development? It can read",
+    "files, and asks you before it changes them or runs programs.",
+    "❯ Not now                                                                                          ",
+    "  Trust this folder",
+    "↑↓ choose · Enter select · Esc cancel"
+  ],
+  "visibleTextSha256": "4cb26eff16fd3793736d648928d8b9b57438ff9d0de2ef44708bac9af7792e40",
+  "pngSha256": "f915c1386be91dfc2d25ec9561b262d6e0a42643c024540269d1c7381354acba",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the folder trust question offers to keep local tools off",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "trust-question.png",
+    "text": "trust-question.txt"
+  }
+}

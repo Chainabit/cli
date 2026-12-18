@@ -1,0 +1,28 @@
+chainabit · ● READY · CLI Runtime Fixture
+/agenda                                                                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────
+Today’s agenda
+› Review outline
+  Show Bits scheduled this week (Monday to Sunday)
+  Show overdue Bits
+↑↓ select · Enter open · Esc back

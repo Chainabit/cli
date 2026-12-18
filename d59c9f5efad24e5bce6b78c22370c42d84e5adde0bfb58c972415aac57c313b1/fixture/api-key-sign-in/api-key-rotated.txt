@@ -1,0 +1,30 @@
+███ ███  chainabit  v2.4.16  Workspace none · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session new · Folder …T/chainabit-cli-tui-5tpEAo/api-key-login/project · 0 bits today
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/login                                                                                             
+  ⎿  Signed in with Chainabit API key cbt_live_fix….
+     What this API key can do:
+       · execution:run: create AI runs (spends credits) · Chainabit checks it on first use
+       ✗ wallet:read: read the wallet balance · not granted to this key
+       ✗ projects:read: read projects · not granted to this key
+       ✓ bits:read: read Bits
+       · bits:write: create and edit Bits · Chainabit checks it on first use
+     Local work in this folder (! shell lines, /diff, /config, /permissions) needs no API
+     permission.
+     With an API key you can chat with Chao, but nothing is saved: no conversation history, memory
+     or local tools. Models, usage and billing need Subscription sign-in.
+
+
+
+
+
+
+
+
+
+
+─ project: …/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-cli-tui-5tpEAo/api-key-login/project ───
+› Message or / for actions · ! for shell
+───────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

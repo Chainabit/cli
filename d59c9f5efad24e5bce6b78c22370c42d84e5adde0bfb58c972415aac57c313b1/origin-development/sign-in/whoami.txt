@@ -1,0 +1,41 @@
+✓ Fetching session…
+  Email                 cli-acceptance-ec65a189@example.test
+  Username              -
+  User ID               f23c7764-94c6-4e85-97e6-4e232baaaf48
+  Role                  authenticated
+  Access token expires  2026-12-18T10:31:59.000Z
+  Session renewal       automatic (a saved refresh credential keeps you signed in)
+  Session expires       not reported by the server
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

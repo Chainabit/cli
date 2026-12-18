@@ -1,0 +1,18 @@
+███ ███  chainabit · Default Workspace · ● READY            
+█ ███ █  AI Chainabit · Model Chao default
+███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens
+───────────────────────────────────────────────────────────
+/mode                                                      
+
+/sessions                                                  
+
+/usage                                                     
+
+/config                                                    
+
+/update                                                    
+  ⎿  Already up to date (v2.4.16).
+! Warning: Approvals waiting: 4 Inbox · Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every c…
+───────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

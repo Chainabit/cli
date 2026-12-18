@@ -1,0 +1,32 @@
+██████  ██████   chainabit  v2.4.16
+██  ██████  ██   Hello, Runtime
+██████  ██████   ● READY · Chao connected
+Workspace CLI Runtime Fixture
+AI        Chainabit · Model Chao default
+Reasoning basic
+Session   new · 0 bits today
+Folder    …lders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-cli-tui-5tpEAo/settings-flow/project
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Welcome to Chainabit
+
+Ask Chao anything about this project, or type / to explore actions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Info: Local tools are off: this folder is not trusted. Trust it with /trust or `chain… Dismiss · F3
+› Message or / for actions · ! for shell
+───────────────────────────────────────────────────────────────────────────────────────────────────
+-- INSERT -- · Ask before edits · Shift+Tab to cycle

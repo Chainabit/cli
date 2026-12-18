@@ -1,0 +1,30 @@
+█▀█▄█▀█  chainabit  v2.4.16  Workspace 00000000-0000- · ● READY
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/login                                                                                             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● Sign in to Chainabit · Esc keeps this conversation
+❯ Chainabit with Subscription                                                                      
+  Browser sign-in · existing account access applies
+  Chainabit API Key
+  Enter a key · its API permissions and local tools, no conversations
+1/2 · type to filter
+───────────────────────────────────────────────────────────────────────────────────────────────────
+› Type to filter
+───────────────────────────────────────────────────────────────────────────────────────────────────
+↑↓ select · type to filter · Enter choose · Esc back

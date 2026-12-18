@@ -1,0 +1,30 @@
+█▀█▄█▀█  chainabit  v  Workspace none · ● READY
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/login                                                                                             
+  ⎿  You need to log in to use the Chainabit shell.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Chainabit API key
+••••••••••••••••••••••••  35 characters
+Hidden, never shown or kept in history · Enter signs in · Esc cancels

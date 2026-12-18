@@ -1,0 +1,28 @@
+chainabit · ● READY · CLI Runtime Fixture
+/files                                                                         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────
+Workspace files
+› Draft notes.txt
+  Storage usage
+  Upload a file
+↑↓ select · Enter open · Esc back
+! Warning: Approvals waiting: 1

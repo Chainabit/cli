@@ -1,0 +1,24 @@
+chainabit · ! APPROVAL · CLI Runtime Fixture
+● approve update
+⡿ Files README.md · Waiting for you
+  One-time authorization; no permanent rule.
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────
+● Files
+  └ README.md
+  One-time authorization; no permanent rule.
+
+Do you want to proceed?
+  1. Yes
+❯ 2. No                                                                        
+Esc to deny · ↑↓ choose · Enter confirm · 1–2 answer · Expires in 54s

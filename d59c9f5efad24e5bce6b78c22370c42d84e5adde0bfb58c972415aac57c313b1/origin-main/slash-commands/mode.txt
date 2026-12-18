@@ -1,0 +1,41 @@
+███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session ff91ae40 · 0 bits today · ↓ 16 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+       Alt+B / Alt+F    Move word left / right
+       Alt+D / Alt+⌫    Delete word forward / backward
+       PgUp / PgDn      Scroll the conversation; End returns to the bottom
+       F2               Reopen a pending question or approval
+       F3               Focus notification actions; Esc returns to your draft
+       Esc              Cancel active chat/shell (a running command is stopped first); when idle,
+       close the palette, then clear the draft
+       Ctrl+C           Cancel active run (a running command is stopped first); when idle, clear
+       the draft, twice to exit
+       Ctrl+D           Exit on an empty draft
+
+/inbox                                                                                             
+
+/memory                                                                                            
+
+/files                                                                                             
+
+/share                                                                                             
+
+/model                                                                                             
+
+/mode                                                                                              
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● Permission mode
+❯ Plan                                                                                             
+  Chao plans first; nothing changes
+  Ask before edits
+  Current · You approve each change
+  Auto approve
+  Safety and permission rules still apply
+  Bypass All
+  This folder, this session; deletions still ask
+1/4 · type to filter
+───────────────────────────────────────────────────────────────────────────────────────────────────
+› Type to filter
+───────────────────────────────────────────────────────────────────────────────────────────────────
+↑↓ select · type to filter · Enter choose · Esc back

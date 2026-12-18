@@ -1,0 +1,24 @@
+███ ███  chainabit  v2.4.16  Workspace CLI Runtime Fixture · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session 23afd17a · 0 bits today · ↓ 42 tokens
+───────────────────────────────────────────────────────────────────────────────
+● approve update
+● Files README.md · Decision recorded · 850ms
+● Approved change applied.
+
+● approve update again
+● Files README.md · Decision recorded · 1.0s
+● Approved change applied.
+
+● approve then deny
+● Files README.md · Declined · 870ms
+  You declined the approval request, so nothing was done.
+● Understood. Nothing was changed.
+
+
+
+
+Info: Local tools are off: this folder is not trusted. Trust it w… Dismiss · F3
+› Tip: /sessions lists earlier conversations; /resume opens one.
+───────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

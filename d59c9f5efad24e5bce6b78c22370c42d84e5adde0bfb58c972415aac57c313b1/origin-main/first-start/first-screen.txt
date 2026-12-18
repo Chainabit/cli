@@ -1,0 +1,41 @@
+███ ███  chainabit  v  Workspace none · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session new · Folder …/cli-acceptance-2417/private/project-origin-main
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/login                                                                                             
+  ⎿  You need to log in to use the Chainabit shell.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● Sign in to Chainabit
+❯ 1. Chainabit with Subscription                                                                   
+     Browser sign-in · existing account access applies
+  2. Chainabit API Key
+     Enter a key · its API permissions and local tools, no conversations
+↑↓ choose · Enter select · Esc cancel

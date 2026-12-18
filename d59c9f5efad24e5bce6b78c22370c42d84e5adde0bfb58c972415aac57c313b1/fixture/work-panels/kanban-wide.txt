@@ -1,0 +1,28 @@
+chainabit · ● READY · CLI Runtime Fixture
+/kanban                                                                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────
+Kanban boards
+› Editorial board
+↑↓ select · Enter open · Esc back

@@ -1,0 +1,36 @@
+██████  ██████   chainabit  v2.4.16
+██  ██████  ██   Hello, CLI
+██████  ██████   ● READY · Chao connected
+Workspace Default Workspace
+AI        Chainabit · Model Chao default
+Reasoning basic
+Session   ee7768a7 · 0 bits today · ↓ 16 tokens
+Folder    /private/tmp/cli-acceptance-2417/private/project-origin-development
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       exit
+       Ctrl+D           Exit on an empty draft
+
+/inbox                                                                                                                 
+
+/memory                                                                                                                
+
+/files                                                                                                                 
+
+/share                                                                                                                 
+
+/model                                                                                                                 
+
+/mode                                                                                                                  
+
+/sessions                                                                                                              
+
+/usage                                                                                                                 
+
+/config                                                                                                                
+
+/update                                                                                                                
+  ⎿  Already up to date (v2.4.16).
+! Warning: Approvals waiting: 4 Inbox · Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

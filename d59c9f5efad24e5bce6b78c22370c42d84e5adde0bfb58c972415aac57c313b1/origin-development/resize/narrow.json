@@ -1,0 +1,91 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "narrow",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:32:43.733Z",
+  "sinceSessionStartMs": 41352,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "/tmp/cli-bundle-2.4.17/bin/chainabit.cjs",
+    "--no-splash",
+    "--ui",
+    "tui"
+  ],
+  "terminal": {
+    "cols": 60,
+    "rows": 18
+  },
+  "activeBuffer": "alternate",
+  "cursor": {
+    "x": 2,
+    "y": 15
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": true,
+    "insertMode": false,
+    "mouseTrackingMode": "drag",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "███ ███  chainabit · Default Workspace · ● READY            ",
+    "█ ███ █  AI Chainabit · Model Chao default",
+    "███ ███  Session ee7768a7 · 0 bits today · ↓ 16 tokens",
+    "───────────────────────────────────────────────────────────",
+    "/mode                                                      ",
+    "",
+    "/sessions                                                  ",
+    "",
+    "/usage                                                     ",
+    "",
+    "/config                                                    ",
+    "",
+    "/update                                                    ",
+    "  ⎿  Already up to date (v2.4.16).",
+    "! Warning: Approvals waiting: 4 Inbox · Dismiss · F3",
+    "› Tip: ? lists the keyboard shortcuts; /help lists every c…",
+    "───────────────────────────────────────────────────────────",
+    "· Ask before edits · Shift+Tab to cycle"
+  ],
+  "visibleTextSha256": "c38a1c6cd2e01fad37493d1566d02995b8384870c0b06fbd638122d8f06a26d8",
+  "pngSha256": "36f2ed6e9dc1894574a8758afae7ca464edefea675556649f8270e47458a3fa3",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the composer is still on screen",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "no row is wider than the terminal",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-alternate",
+      "description": "the managed TUI owns the alternate screen buffer",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "narrow.png",
+    "text": "narrow.txt"
+  }
+}

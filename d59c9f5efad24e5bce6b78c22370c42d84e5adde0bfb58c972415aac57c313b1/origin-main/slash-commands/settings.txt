@@ -1,0 +1,41 @@
+███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session ff91ae40 · 0 bits today · ↓ 16 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/inbox                                                                                             
+
+/memory                                                                                            
+
+/files                                                                                             
+
+/share                                                                                             
+
+/model                                                                                             
+
+/mode                                                                                              
+
+/sessions                                                                                          
+
+/usage                                                                                             
+
+/config                                                                                            
+───────────────────────────────────────────────────────────────────────────────────────────────────
+ Settings   Usage   Profile   Status  
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ⌕ Search settings…                                                                              │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────╯
+This device
+❯ Permission mode                                                      Ask before edits · Last used
+  Model                                                                      Chao default · Default
+  Reasoning                                                                         Basic · Default
+  Conversation sync                                                                         Local ›
+  Local tool rules                                                                           View ›
+  Command time limit                                                                     15 minutes
+  Programs per command                                                                          256
+  Open files per program                                                                       4096
+  Run commands in the background                                                               true
+↓ 19 more
+
+How Chao treats edits and tools, in the cloud and on this machine. Shift+Tab also changes it; the …
+Enter/Space to change · / to search · ←/→ tabs · Esc to close

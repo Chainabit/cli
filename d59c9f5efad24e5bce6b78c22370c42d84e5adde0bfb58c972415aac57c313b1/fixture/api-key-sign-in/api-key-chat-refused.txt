@@ -1,0 +1,30 @@
+███ ███  chainabit  v2.4.16  Workspace 00000000-0000- · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session new · Folder …T/chainabit-cli-tui-5tpEAo/api-key-login/project · 0 bits today
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● Error
+  This API key cannot chat: it does not have the execution:run permission. Create a key that
+  includes it (chainabit auth keys create <name> --scope execution:run), or use /login
+  subscription; your API key stays saved.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Info: With an API key you can chat with Chao, but nothi… Chainabit with Subscription · Dismiss · F3
+› Message or / for actions · ! for shell
+───────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

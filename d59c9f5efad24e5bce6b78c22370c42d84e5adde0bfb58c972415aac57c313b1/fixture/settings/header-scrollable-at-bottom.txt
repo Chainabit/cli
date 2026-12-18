@@ -1,0 +1,32 @@
+  Report line 093
+  Report line 094
+  Report line 095
+  Report line 096
+  Report line 097
+  Report line 098
+  Report line 099
+  Report line 100
+  Report line 101
+  Report line 102
+  Report line 103
+  Report line 104
+  Report line 105
+  Report line 106
+  Report line 107
+  Report line 108
+  Report line 109
+  Report line 110
+  Report line 111
+  Report line 112
+  Report line 113
+  Report line 114
+  Report line 115
+  Report line 116
+  Report line 117
+  Report line 118
+  Report line 119
+  Report line 120
+Info: Local tools are off: this folder is not trusted. Trust it with /trust or `chain… Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+───────────────────────────────────────────────────────────────────────────────────────────────────
+-- INSERT -- · Ask before edits · Shift+Tab to cycle

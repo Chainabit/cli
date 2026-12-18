@@ -1,0 +1,120 @@
+{
+  "schema": "chainabit-cli-tui-state/1",
+  "stateId": "updated",
+  "render": "emulated terminal: real PTY bytes parsed by @xterm/headless and drawn by xterm.js in headless Chrome; not a native terminal screenshot",
+  "capturedAt": "2026-12-17T22:14:24.804Z",
+  "sinceSessionStartMs": 8073,
+  "commit": "377cd0348c8f4bb4202c4132edcceec93fef17a1",
+  "bundleSha256": "d59c9f5efad24e5bce6b78c22370c42d84e5adde0bfb58c972415aac57c313b1",
+  "commandLine": [
+    "/private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/cli-acceptance-node-6cxLQ4/bin/node",
+    "<tmp>/private/update/launch.cjs",
+    "--no-splash",
+    "--ui",
+    "tui",
+    "update"
+  ],
+  "terminal": {
+    "cols": 100,
+    "rows": 41
+  },
+  "activeBuffer": "normal",
+  "cursor": {
+    "x": 0,
+    "y": 1
+  },
+  "modes": {
+    "applicationCursorKeysMode": false,
+    "applicationKeypadMode": false,
+    "bracketedPasteMode": false,
+    "insertMode": false,
+    "mouseTrackingMode": "none",
+    "originMode": false,
+    "reverseWraparoundMode": false,
+    "sendFocusMode": false,
+    "synchronizedOutputMode": false,
+    "wraparoundMode": true
+  },
+  "rows": [
+    "✓ Updated to v2.4.16 — restart to use it.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "visibleTextSha256": "25100ea989bf150aa148062db11376264b7dd7beead411d02967e93ee3b3920f",
+  "pngSha256": "94b6cd10cdeadea8cce307c59039d086dc2e1718ffc1eff6a888f8d5ef5db06c",
+  "assertions": [
+    {
+      "id": "assertion-1",
+      "description": "the update ends successfully",
+      "passed": true
+    },
+    {
+      "id": "assertion-2",
+      "description": "the update installed a release into the private prefix",
+      "passed": true
+    },
+    {
+      "id": "assertion-3",
+      "description": "the screen names the installed version",
+      "passed": true
+    },
+    {
+      "id": "no-raw-failure-text",
+      "description": "the screen shows no raw validation, module, type or stack text",
+      "passed": true
+    },
+    {
+      "id": "active-buffer-normal",
+      "description": "the shell has its normal screen buffer back",
+      "passed": true
+    },
+    {
+      "id": "browser-matches-headless",
+      "description": "the xterm.js page that was drawn shows exactly the parsed PTY screen",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "files": {
+    "png": "updated.png",
+    "text": "updated.txt"
+  }
+}

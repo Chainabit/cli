@@ -1,0 +1,60 @@
+██████  ██████   chainabit  v2.1.0
+██  ██████  ██   Hello, Runtime
+██████  ██████   ● READY · Chao connected
+Workspace Todo project
+AI        Chainabit · Model Chao default
+Reasoning basic
+Session   evidence
+Folder    /private/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-cards-FngcFJ/todo-project
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+● Wrote todo-app.html · +8 −0
+  └ Wrote 8 lines
+    1  <!doctype html>
+    2  <title>Todo</title>
+    3  <h1>Todo</h1>
+    4  <ul id="list"></ul>
+    5  <script>
+    6    const items = ["write", "ship"];
+    7    document.getElementById("list").innerHTML = items.map((i) => `<li>${i}</li>`).join("");
+    8  </script>
+
+● Read todo-app.html · 8 lines
+  └ 1  <!doctype html>
+    2  <title>Todo</title>
+    3  <h1>Todo</h1>
+    4  <ul id="list"></ul>
+    5  <script>
+    6    const items = ["write", "ship"];
+    7    document.getElementById("list").innerHTML = items.map((i) => `<li>${i}</li>`).join("");
+    8  </script>
+
+● Edited todo-app.html · +2 −2
+  └ Added 2 lines, removed 2 lines
+    1   <!doctype html>
+    2  -<title>Todo</title>                                                                      
+    2  +<title>Todo list</title>                                                                 
+    3   <h1>Todo</h1>
+    4   <ul id="list"></ul>
+    5   <script>
+    6  -  const items = ["write", "ship"];                                                       
+    6  +  const items = ["write", "test", "ship"];                                               
+    7     document.getElementById("list").innerHTML = items.map((i) => `<li>${i}</li>`).join("");
+    8   </script>
+
+● Listed …folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-cards-FngcFJ/todo-project · 1 entry
+  └ todo-app.html 227
+
+● Searched title in …2lfcp5ydfmsb6400000gn/T/chainabit-cards-FngcFJ/todo-project · 1 match
+  └ todo-app.html:2: <title>Todo list</title>
+
+● Bash(ls -1 todo-app.html missing.txt) · exit 1
+  └ It ran and failed.
+    ls: missing.txt: No such file or directory
+
+● Deleted todo-app.html · ctrl+o to expand
+
+│ Done: written, patched, listed, searched, a command that failed, and removed.
+─ todo-project: …vate/var/folders/9s/hpp8fq5s72lfcp5ydfmsb6400000gn/T/chainabit-cards-FngcFJ/todo-project ───
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+· Ask before edits · Shift+Tab to cycle

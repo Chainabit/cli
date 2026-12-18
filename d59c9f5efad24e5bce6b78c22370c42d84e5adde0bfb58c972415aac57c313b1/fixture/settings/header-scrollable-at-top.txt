@@ -1,0 +1,32 @@
+███ ███  chainabit  v2.4.16  Workspace CLI Runtime Fixture · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session 564a6215 · 0 bits today · ↓ 42 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● write a long report
+● Report line 001
+  Report line 002
+  Report line 003
+  Report line 004
+  Report line 005
+  Report line 006
+  Report line 007
+  Report line 008
+  Report line 009
+  Report line 010
+  Report line 011
+  Report line 012
+  Report line 013
+  Report line 014
+  Report line 015
+  Report line 016
+  Report line 017
+  Report line 018
+  Report line 019
+  Report line 020
+  Report line 021
+  Report line 022
+↓ Back to bottom · End
+Info: Local tools are off: this folder is not trusted. Trust it with /trust or `chain… Dismiss · F3
+› Tip: ? lists the keyboard shortcuts; /help lists every command.
+───────────────────────────────────────────────────────────────────────────────────────────────────
+-- INSERT -- · Ask before edits · Shift+Tab to cycle

@@ -1,0 +1,41 @@
+███ ███  chainabit  v2.4.16  Workspace Default Workspace · ● READY
+█ ███ █  AI Chainabit · Model Chao default · Reasoning basic
+███ ███  Session ee7768a7 · 0 bits today · ↓ 216 tokens
+───────────────────────────────────────────────────────────────────────────────────────────────────
+
+/share                                                                                             
+
+/model                                                                                             
+
+/mode                                                                                              
+
+/sessions                                                                                          
+
+/usage                                                                                             
+
+/config                                                                                            
+
+/update                                                                                            
+  ⎿  Already up to date (v2.4.16).
+
+● Acceptance preview notebook. Create a downloadable Chainabit cloud artifact named
+  preview-notebook.md with one Markdown reading note.
+● Write artifact · Approved. It can proceed. · 2.4s
+● The reading notebook is ready.
+
+· An artifact was updated.
+
+· document
+· Saved in Chainabit, not on this computer. Type /preview to open it.
+
+/preview                                                                                           
+  ⎿  Downloading the artifact…
+     Saved a private copy:
+     /tmp/cli-acceptance-2417/private/person-origin-development/config/state/previews/8f400085-3619
+     -487c-b4b2-efbe74bc623c/b298e27a-77e8-4b0a-a9de-fff3598b067d/preview-notebook.md
+───────────────────────────────────────────────────────────────────────────────────────────────────
+● Open the saved copy with your default app?
+  └ One time only; no permanent rule.
+❯ 1. Allow once                                                                                    
+  2. Deny
+Esc to deny · ↑↓ choose · Enter confirm · 1–2 answer

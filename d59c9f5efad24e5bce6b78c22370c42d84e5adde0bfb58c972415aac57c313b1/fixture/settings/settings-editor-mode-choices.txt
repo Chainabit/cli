@@ -1,0 +1,32 @@
+█▀█▄█▀█  chainabit  v2.4.16  Workspace CLI Runtime Fixture · ● READY
+▀▀▀ ▀▀▀  AI Chainabit · Model Chao default · Reasoning basic
+───────────────────────────────────────────────────────────────────────────────────────────────────
+/config                                                                                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+───────────────────────────────────────────────────────────────────────────────────────────────────
+ Settings   Usage   Profile   Status  
+
+Editor mode
+❯ Normal ✓
+  Vim
+
+How the message box is edited: normal keys, or Vim (Esc for normal mode, i to insert).
+↑/↓ to choose · Enter to select · Esc to go back
