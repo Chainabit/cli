@@ -61,6 +61,7 @@ The npm version is computed from commit types, so the type must say what changed
 4. After CI is green a maintainer merges with **Squash and merge**. Your branch is deleted automatically.
 
 A merge to `main` can publish a release: the pull request title decides the version (`fix:` patch, `feat:` minor), and a documentation-only change (`docs:`, `chore:`) never releases.
+The release pull request sets package.json `version` to the version the bundle reports, so no follow-up version pull request is needed.
 
 ## Documentation contributions
 

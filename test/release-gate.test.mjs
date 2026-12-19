@@ -8,6 +8,7 @@ import {
   checkProduction,
   checkProvenance,
   checkReceipt,
+  compareVersions,
   commandPaths,
   fetchAdvertised,
   inventoryDigest,
@@ -21,7 +22,7 @@ import {
 const DIGESTS = { 1: 'a'.repeat(64), 2: 'b'.repeat(64) };
 const bundleBytes = (speaks = 2, requires = 2) =>
   Buffer.from(
-    `#!/usr/bin/env node\n/* chainabit-cli-api-protocol speaks=${speaks} requires=${requires} */\n"use strict";\n`,
+    `#!/usr/bin/env node\n/* chainabit-cli-api-protocol speaks=${speaks} requires=${requires} */\n"use strict";\nif (process.argv[2] === '--version') console.log('2.4.20');\n`,
   );
 const sidecar = (bundle, change = {}) => ({
   schema: 1,
@@ -366,6 +367,11 @@ test('canonical JSON is key-order independent', () => {
   assert.equal(receiptDigest({ a: 1, b: 2, digest: 'x' }), receiptDigest({ b: 2, a: 1 }));
 });
 
+test('package.json and bundle versions must match', () => {
+  assert.deepEqual(compareVersions('2.4.20', '2.4.20'), []);
+  assert.match(compareVersions('2.4.19', '2.4.20')[0], /2\.4\.19.*2\.4\.20.*release pull request must set package\.json/);
+});
+
 /* ------------------------------ end to end ------------------------------ */
 
 function repository({ withSidecar = true, withReceipt = true } = {}) {
@@ -375,6 +381,7 @@ function repository({ withSidecar = true, withReceipt = true } = {}) {
   mkdirSync(join(root, 'shots', 'origin-main'), { recursive: true });
   const bundle = bundleBytes();
   writeFileSync(join(root, 'bin', 'chainabit.cjs'), bundle);
+  writeFileSync(join(root, 'package.json'), JSON.stringify({ version: '2.4.20' }));
   if (withSidecar)
     writeFileSync(
       join(root, 'bin', 'chainabit.provenance.json'),
@@ -406,6 +413,12 @@ test('the gate passes a provable bundle and fails closed otherwise', async (t) =
   const passed = await gate(good);
   assert.equal(passed.ok, true, report(passed));
   assert.match(report(passed), /RESULT: PASS/);
+
+  writeFileSync(join(good, 'package.json'), '{');
+  const unreadableVersion = await gate(good);
+  assert.ok(unreadableVersion.sections.find(({ name }) => name === 'VERSION').problems.length);
+  assert.match(report(unreadableVersion), /FAIL {2}VERSION[\s\S]*could not read package\.json or the bundle version/);
+  writeFileSync(join(good, 'package.json'), JSON.stringify({ version: '2.4.20' }));
 
   // Production behind the bundle: the 2026-11-12 incident.
   const behind = await gate(good, {

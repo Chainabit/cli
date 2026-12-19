@@ -114,6 +114,12 @@ jobs:
       - name: Install release tooling
         run: npm install --no-save --package-lock=false semantic-release@25.0.9 @semantic-release/commit-analyzer@13.0.1 @semantic-release/github@12.0.10 @semantic-release/npm@13.2.0 @semantic-release/release-notes-generator@14.1.1
 
+      - name: The release publishes the version package.json names
+        run: node scripts/check-next-release-version.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
       - name: Release (dry run)
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run
         run: ./node_modules/.bin/semantic-release --dry-run

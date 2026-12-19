@@ -29,7 +29,7 @@
  * There is no override. A production API that does not advertise a level (it
  * predates the route) is not promotable: deploy the API first.
  */
-import { spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -41,6 +41,11 @@ export const PROVENANCE_FILE = 'chainabit.provenance.json';
 
 export const sha256 = (bytes) =>
   createHash('sha256').update(bytes).digest('hex');
+
+export function compareVersions(packageVersion, bundleVersion) {
+  if (packageVersion === bundleVersion) return [];
+  return [`package.json version ${packageVersion} does not match bundle version ${bundleVersion}; the release pull request must set package.json to the bundle's version`];
+}
 
 /** Stable serialisation: sorted keys, no whitespace. */
 export function canonicalJson(value) {
@@ -329,7 +334,7 @@ export function checkReceipt({
   return problems;
 }
 
-/** Runs the three checks. Returns `{ ok, sections, bundleSha256 }`. */
+/** Runs the release checks. Returns `{ ok, sections, bundleSha256 }`. */
 export async function releaseGate({
   root,
   bundlePath = 'bin/chainabit.cjs',
@@ -344,12 +349,24 @@ export async function releaseGate({
     existsSync(resolve(root, file)) ? readFileSync(resolve(root, file)) : null;
   const bundle = read(bundlePath);
   if (!bundle) throw new Error(`No bundle at ${bundlePath}`);
+  let versionProblems;
+  try {
+    const packageJson = JSON.parse(readFileSync(resolve(root, 'package.json'), 'utf8'));
+    const bundleVersion = execFileSync(process.execPath, [resolve(root, bundlePath), '--version'], {
+      encoding: 'utf8',
+      timeout: 20_000,
+    }).trim();
+    versionProblems = compareVersions(packageJson.version, bundleVersion);
+  } catch {
+    versionProblems = ['could not read package.json or the bundle version'];
+  }
+  const sections = [{ name: 'VERSION', problems: versionProblems }];
   const sidecar = read(join(dirname(bundlePath), PROVENANCE_FILE));
   const provenance = checkProvenance({
     bundle,
     sidecarText: sidecar ? sidecar.toString('utf8') : null,
   });
-  const sections = [{ name: 'PROVENANCE', problems: provenance.problems }];
+  sections.push({ name: 'PROVENANCE', problems: provenance.problems });
 
   if (provenance.provenance)
     sections.push({
