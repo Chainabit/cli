@@ -1,2 +1,4 @@
-# Global owner — required reviewer on all PRs
-* @ofcskn
+# Workflows and the release and safety gates need the owner's review.
+# Every other change needs one approval from anyone with write access.
+/.github/ @ofcskn
+/scripts/ @ofcskn
