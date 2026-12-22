@@ -1,12 +1,13 @@
 # Changelog
 
-All notable changes to the Chainabit CLI are documented in this file.
+All notable changes to the Chainabit CLI are documented for each version.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-This file is updated automatically by the release pipeline. It intentionally
-contains only user-facing changes — no internal implementation details.
+The notes of every version since 1.1.0 are on the
+[releases page](https://github.com/Chainabit/cli/releases), written when the
+version is published. The versions before that are listed below.
 
 ## [1.0.3](https://github.com/Chainabit/cli/compare/v1.0.2...v1.0.3) (2026-07-08)
 

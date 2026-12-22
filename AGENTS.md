@@ -16,7 +16,7 @@ Follow the workspace root contract (`../AGENTS.MD`) first; this file overrides i
 | `scripts/` | `check-dist-safety`, `check-release-typing`, `release-gate` |
 | `test/` | `node:test` suites for the command inventory, behaviour contracts, release typing and gate |
 | `acceptance/` | Acceptance receipts and screenshots (evidence, not source) |
-| `.releaserc.json`, `CHANGELOG.md` | semantic-release configuration and its generated changelog |
+| `.releaserc.json`, `CHANGELOG.md` | semantic-release configuration, and the changelog that points to the GitHub releases it writes |
 | `install.ps1`, `install.sh` | Windows and macOS/Linux installers, served from `main` |
 
 ## Verify
