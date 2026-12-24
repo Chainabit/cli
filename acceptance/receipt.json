@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "bundle": {
-    "sha256": "82fd2b547d41e7e6178c61674532e4056a8e7b1dd81adc1755549dfb4b601730"
+    "sha256": "1aa9ea15f5964e109fd7dac175d90450c560d5308447833a02febe132b760bba"
   },
   "inventory": {
     "commands": 352,
@@ -14,7 +14,7 @@
     {
       "api": {
         "ref": "origin/main",
-        "sha": "2b64d7f7d92824cab212add10340e3af1554106a",
+        "sha": "ec155af929da2fecec52c85ad64caf2b20693986",
         "cliApiProtocol": 32
       },
       "commands": {
@@ -32,8 +32,8 @@
             {
               "id": "first-screen",
               "ok": true,
-              "screen": "fe9edda2bc9c93a115e2bcc912dcf330e47b51cf25743d170e055974cf4bce39",
-              "screenshot": "2bb7c9359e040f204871b0844e1828029738512ffa73e97065ae016769d77aff",
+              "screen": "03a03b1c408be19a11761c9a371047ef7a38817aca68b664882315ecb7bce3f9",
+              "screenshot": "e10c8bcd4a08193ddd0f501a7aa274addcb669ec2b8a68a5e9ba9bc8640b8dc9",
               "file": "origin-main/first-start/first-screen.png"
             }
           ]
@@ -45,15 +45,15 @@
             {
               "id": "signed-in",
               "ok": true,
-              "screen": "b0f95f2e7d9d626991c42e52a51ee71db5bdbdec17884ae206c822946a6c0c8e",
-              "screenshot": "f01af2f4ba83dab6b65420f93f75bc5ff9fb8070beed90c6cc00e70201a148b6",
+              "screen": "a74f949024bf17fcb554ed5f082e712b86dc15294663b954e9a5ed2adbad6a3c",
+              "screenshot": "ceeef35b116c7e456fe30fe95629011ebbd42bd08b75cfa68b426098f1261c31",
               "file": "origin-main/sign-in/signed-in.png"
             },
             {
               "id": "whoami",
               "ok": true,
-              "screen": "ad4a6c6468da58d92fe3272371b4491c22543aecc0b00e413d3cb2b67bd04196",
-              "screenshot": "64a4546e16ccc7462bfcc1067b5d4f33ed376bac4ffe483172a016608cfd8648",
+              "screen": "afaabb89e8aec0b83ec2a4ef0385003fdd5a59a05c5938c800aa05ffab0a52a2",
+              "screenshot": "a777213aebdfae987b20571f470d72eede292e40e00e6b2878f83395cefc16af",
               "file": "origin-main/sign-in/whoami.png"
             }
           ]
@@ -65,22 +65,22 @@
             {
               "id": "trust-question",
               "ok": true,
-              "screen": "266ccd1c73a4edf9fbc14739179eccf8dc18dc0fc51f20694f3cc29250d1c2d9",
-              "screenshot": "964790ecc98a6a9dfea2ac31e5c0646691098d156cc978b7a2c1d7e7219a3965",
+              "screen": "15cded5b9d9bcaec9e94627a8f4f1970fb6a9364f7a3e668b134852d280b6f21",
+              "screenshot": "2e0c327f9387e9a8ecd7b09c17d7277cb7faaf6e4c23f2eeb92e003f8311c782",
               "file": "origin-main/message/trust-question.png"
             },
             {
               "id": "ready",
               "ok": true,
-              "screen": "40508f3d2d3e7d4c4438e0360569d8255b95bd61a706ff448d0d1fb6aaac2e05",
-              "screenshot": "9d9fc4a91c20e04c63d5135c72af69ec365e5b94c28b69392b6fad7edd30f5db",
+              "screen": "7c22e1a7e3b2303ab51aa10fce45884db6ffd00caa263f09a9cc21a52f480a59",
+              "screenshot": "e8c09b033f3ae08891495261377918740e221b9dc273d755b2ebf4ae024f6564",
               "file": "origin-main/message/ready.png"
             },
             {
               "id": "reply",
               "ok": true,
-              "screen": "6730d9e636c8a4f841b83023e298f5351eb1f97511f457f0721d51e135594e75",
-              "screenshot": "586e0154a6c7dde6d157f5d50b212889c15d05e932316e62864f38fbdd1aea3e",
+              "screen": "22be19949aebf41092d564fcda7aab862ff38a262a4246aa6605f174cce91eb6",
+              "screenshot": "cece01f4d0a0adfe82203174a68a77f50b5318088cc5b8dfcedad76a7057ad13",
               "file": "origin-main/message/reply.png"
             }
           ]
@@ -92,85 +92,85 @@
             {
               "id": "palette",
               "ok": true,
-              "screen": "7ff27ed5d26facd637a04e09ce60b6d5d7163d97a211a6433e15c08b3f447077",
-              "screenshot": "1971f7b21f7e3b81bac0b7d73ffac70b027b99e2e417e5503ebb21037b3fc901",
+              "screen": "d31b84f3cb766a954add39840f6c17b59660706fd52e6457ef550cec2c8703a2",
+              "screenshot": "7d794d24f4791b2de7f56077e525c47d3fffca09e62eedd517ff6ae9613f25a8",
               "file": "origin-main/slash-commands/palette.png"
             },
             {
               "id": "help",
               "ok": true,
-              "screen": "9f0c5bde9c1d6334848a9cc0a6eeb0a3418f78b6b45e1149f2d6928ada8c1356",
-              "screenshot": "f50506f66f885716220a038c9414c182a4f5ab613449f19ac5b0e5273f9409cb",
+              "screen": "91874fc3f1b7aae7e708399217c8a159feaa862691fd6859ecf8f0a6a9ea1594",
+              "screenshot": "88ccea2305285d175e7ca4c820030563265051d71c5200e7769a97c181b60361",
               "file": "origin-main/slash-commands/help.png"
             },
             {
               "id": "inbox",
               "ok": true,
-              "screen": "c0e1061de383721e57d932b883c070d24ade8040787f4e2ff9b93134c6afcde8",
-              "screenshot": "eeb321b21a4a3caaeacd0d2ba3958c55b4d700bf2dc09b241e6d2faa32072d40",
+              "screen": "cc10ac732fd688c66b570dd2f88f4182598db82c15050f302447581f46005d64",
+              "screenshot": "df839228a68db7859e40ce7ca91a140e5575b9a9479df6864994094cc00c801c",
               "file": "origin-main/slash-commands/inbox.png"
             },
             {
               "id": "memory",
               "ok": true,
-              "screen": "14d930e0873c2110ea4fd3bba10f75c25110f634de4b3cc9da50a5f54f344215",
-              "screenshot": "dc46e46d41a67ac6e42937d1180097d775e7e8f91c29c5035e749c3ac947530b",
+              "screen": "55da1def8adc402c063e5aa30140bbee27e1becdaea5f7722e246d717f292be0",
+              "screenshot": "5168510182bc7fa2149868db93d3e160200071bd505184d6de7a75069ad915c6",
               "file": "origin-main/slash-commands/memory.png"
             },
             {
               "id": "files",
               "ok": true,
-              "screen": "3e70e6ce321690b1286918ab0c21eb5df1b0e1ed0510db51b5c1e2afa1f1360d",
-              "screenshot": "0d6b58ea1b12c78abebf2a4b2b9b9a8f78063e2cdfe084fbb0fe3d99571cdf3a",
+              "screen": "7e77252e4f752c8612fe144c00788b07b69a07a32b034500107aa9d68561a50b",
+              "screenshot": "a83d95880cc6ffd37456d14c59e0387d0b5dfd2a0d1002c99b6ed17f69c0c7ae",
               "file": "origin-main/slash-commands/files.png"
             },
             {
               "id": "share",
               "ok": true,
-              "screen": "929f236265aa2b65c1443647741a3050515b98900628da624bd7b46657f11ff7",
-              "screenshot": "7075e851da78a9c9269cc42a5bdc2bd7068ffafe1e8e5aac120d8193f7f85de1",
+              "screen": "8f9c1ba05ca8ecfae55ee210dec2d51de9365d7857d41e9480a5df271b3a0ebb",
+              "screenshot": "bc2cbc7848442ce79a2aee1b2125d2ef808a81c6e41690330194c92855be2050",
               "file": "origin-main/slash-commands/share.png"
             },
             {
               "id": "model",
               "ok": true,
-              "screen": "abff6d6148b85c1413d47b72ddf781481e79aacbd08441f34139faeed859ab02",
-              "screenshot": "37881ddc83c7e3f21a0bef9e4072a3f8273b1357195919c2648442bdbbe30449",
+              "screen": "1da229dda2f4a3c38da2e4a4696c721c76673a2a8ec81fcacd275793915fa516",
+              "screenshot": "3c8ca25496140e7edc319bdffb3ed026e04aad82b13f51ef9ef7303e2d308b46",
               "file": "origin-main/slash-commands/model.png"
             },
             {
               "id": "mode",
               "ok": true,
-              "screen": "0fe31c6ee192d8691a34cc913a6ee1d749a5d6fcd3c2ce911bbfbb964406f46a",
-              "screenshot": "38dc2babdaf068a74b0064bb66825b61680dec0a4aa9c73ac1733683621087dd",
+              "screen": "f4dfdbb6bbe90a27afbe9cb18c6b76f9dd3f3b9f4e01226a2959896014942e1b",
+              "screenshot": "7788ce83672543a30d31d054f8b73a6abb202ba793cf31e93574bfd20d3c2e5b",
               "file": "origin-main/slash-commands/mode.png"
             },
             {
               "id": "sessions",
               "ok": true,
-              "screen": "f69f66b3691c0e87660b13622c5307decfcfcae2414bbdf3afbe6c8afb3fa5d3",
-              "screenshot": "f4bf974c062491bfa97544cf79df3175310c5c4308b8d39ca0f1fd7f493ab33f",
+              "screen": "849d4748c8755e036dbbf7aae73f2e29c41d76540f5d94f53ddc93b13d01c5af",
+              "screenshot": "b6cd796612a8f3e73f94536870f6f77b69b93c6192da31f8ba9e12037d4c92e1",
               "file": "origin-main/slash-commands/sessions.png"
             },
             {
               "id": "usage",
               "ok": true,
-              "screen": "f00c2fad2d01dacaf7b7ada77a2f25df94bf5d68a234068adaddbaff13c9a4a4",
-              "screenshot": "98c98495d860cf56d49893624312e0cc91c1d8f6d945cd42fe968efac71cf067",
+              "screen": "e489bcef830d2cd118f8eedd1ebca99633025f997e6cc5f05c37880d9aecc748",
+              "screenshot": "14cc190170396befb265fae53ee505fd3c22f8d0c756faab1faa8c587181433c",
               "file": "origin-main/slash-commands/usage.png"
             },
             {
               "id": "settings",
               "ok": true,
-              "screen": "995e708935ab50c27d0cc4f56d38915585bb5b65511965b3b4cf11147f142ebd",
-              "screenshot": "3dcd4ee9e58fec97ab9c7fb9582b4cd5f073c577743ae2c9e8a49ac6f2df8cd8",
+              "screen": "4fe5a13848880601bf89d9767dbd79161537429d9d91fd1044c3aa67e15c77e6",
+              "screenshot": "0ad57a7723e6d879f57989187a4684532aea5d5e64fc34fecbdf49b468444253",
               "file": "origin-main/slash-commands/settings.png"
             },
             {
               "id": "update-check",
               "ok": true,
-              "screen": "0f5dde8e9b8544c4b118c4ea7b32a06bcadca1c779879cc1b1f320da7f84083a",
-              "screenshot": "f1a72974246e7f94e4dc30216eb43cfdb76877ecc26fc6f4358ca14b33dd2701",
+              "screen": "511d0925c26d617c51ee711b7a33cac36129afb0b6db314ea15f60bb22519369",
+              "screenshot": "3e16b0a7f533e51175fc27b61c303dd6b5a960af33ec3fafe067c3f06f9d3f67",
               "file": "origin-main/slash-commands/update-check.png"
             }
           ]
@@ -182,15 +182,15 @@
             {
               "id": "narrow",
               "ok": true,
-              "screen": "3eef963454c930960ebe060c9b3220afb7ebf02bad004988c2f5617a1e1849fc",
-              "screenshot": "8496dcc651c14ef68720f46f3e1322f49bb74ecff6a7216cfd0be17ef67a3106",
+              "screen": "b8332fbf0181c7e33ff7df608c8470771b14f9289d770ff849ef647f9b4614e5",
+              "screenshot": "72dc39d3eb8b1cea9075fec5345a69b39584024b02ddf88bce8d6d3579f767b7",
               "file": "origin-main/resize/narrow.png"
             },
             {
               "id": "wide",
               "ok": true,
-              "screen": "093280853260e14eb0d9a7b70ba9abb7a69ce80af7282d1b5a8fd90935e9e5b7",
-              "screenshot": "f573c3c7ea05295179a71a5bde7f844ccab5c2a9c1de7959cd0a0f673824956e",
+              "screen": "81a4d18fbdd4f6bfd2f0a9f15a336a3f1bad7de013a5f8bc86c03bdf27e84f93",
+              "screenshot": "b390bae93fe7499e276ef6178ebc85e98280d120fcfb6bb96be020f6c964c9aa",
               "file": "origin-main/resize/wide.png"
             }
           ]
@@ -202,15 +202,15 @@
             {
               "id": "wheel-up",
               "ok": true,
-              "screen": "2d5f07b8197406f09eabf59214771ac6ef9f7e9db72c45f595cf31d9039b40c8",
-              "screenshot": "acccf440903cb7ba414fdf189384744b9c0603ea24d3eed1d0eb608976185996",
+              "screen": "c0099d953d1606e20bef281f13e1448fe1ba69d5287deb8a32e4727ca9e3cf3e",
+              "screenshot": "308c1f9359736ed5a52235808ffa2c3c816d7fa6525a8d11a97322f8c696386c",
               "file": "origin-main/scroll/wheel-up.png"
             },
             {
               "id": "wheel-back",
               "ok": true,
-              "screen": "0f5dde8e9b8544c4b118c4ea7b32a06bcadca1c779879cc1b1f320da7f84083a",
-              "screenshot": "f1a72974246e7f94e4dc30216eb43cfdb76877ecc26fc6f4358ca14b33dd2701",
+              "screen": "511d0925c26d617c51ee711b7a33cac36129afb0b6db314ea15f60bb22519369",
+              "screenshot": "3e16b0a7f533e51175fc27b61c303dd6b5a960af33ec3fafe067c3f06f9d3f67",
               "file": "origin-main/scroll/wheel-back.png"
             }
           ]
@@ -222,15 +222,15 @@
             {
               "id": "drag",
               "ok": true,
-              "screen": "f017794c14540b9b0fc527bc64ccedc5e02923b40c6d0442e556502f3c81d287",
-              "screenshot": "437ffe32073390dbdebec12322cd0ddedd1ac114d8a626b5d5cec4c6a6a04a3f",
+              "screen": "e77a3871c4272b5c0faccbb5efb58ded17d925a5b6c81ca61bc63754f2bcfaf9",
+              "screenshot": "246eb10cc310b0279a93a610fb14064e3d8cfcaa26d6567f589a9ae8c271a9d9",
               "file": "origin-main/selection/drag.png"
             },
             {
               "id": "after",
               "ok": true,
-              "screen": "198296916c4fdfe299bbec39036c294179253423f7991f5d7e15f7dd0498f272",
-              "screenshot": "90521b149f8a3f7f1699e11c4227a4308336c6577ae56748f49f56938264da49",
+              "screen": "40c42094f8784766f0abc90760213bdda03fc63218489f24cc12a0545eea9df7",
+              "screenshot": "4341b4696c70f877c3f4a248e5117c81fb3c706b81e452084cd17821a6cc5272",
               "file": "origin-main/selection/after.png"
             }
           ]
@@ -242,22 +242,22 @@
             {
               "id": "stored",
               "ok": true,
-              "screen": "139986addf6687f30d3e61b386261a0b1d38acd7eecad11ca5e82fe778d18398",
-              "screenshot": "f6b42e72a3c3b67f2f2dfcf2a9ba535b8df14628aba8c3d91bb703f154960871",
+              "screen": "7930d424c583ce5a1721deec187b2d6ca5c577efc3b2054bf9687684ec8635dd",
+              "screenshot": "9e62026c6193e00ffb410b98795a1850b1d5b79c8f87207ee598b1d4dff0cab2",
               "file": "origin-main/preview/stored.png"
             },
             {
               "id": "downloaded",
               "ok": true,
-              "screen": "7d7dbb5c625091761c0238a530365638e6f21ad4171d6e63b6c10a7be1024627",
-              "screenshot": "73c914fd5454e94a2472d25e77fac6dac4c7646009bdf2d4a87c9f0084140bf3",
+              "screen": "22db8105e36180ce0ba4d9728f836c167ab1e3da58e39d1e6fa306c173652ac4",
+              "screenshot": "9093ddb371a32b308dc5772c5a61b6be1a2abe0ccc09b913f0e40c1432c25d15",
               "file": "origin-main/preview/downloaded.png"
             },
             {
               "id": "kept",
               "ok": true,
-              "screen": "a7eaa1612960087c75fe29bcbb7c2c74820654ca46acb33dc89310abfbbd0b48",
-              "screenshot": "283656c8eba502b942bcec483bd07e22668ae627868247b423e96c86dec86d93",
+              "screen": "7cbe49514f3afe3f5926f7bfd198c1d24bc4299e6236f6a4da3c12cf88fad3b8",
+              "screenshot": "be008936cadf399ce752522db7d3e492c9c3fb599f13ff1ee4068f60f6702e64",
               "file": "origin-main/preview/kept.png"
             }
           ]
@@ -269,8 +269,8 @@
             {
               "id": "restored",
               "ok": true,
-              "screen": "ab451430985c9bdfc7a222940b6df5df1654bb0b4b775a4448edf96f5a087fbd",
-              "screenshot": "a58c4c4de914b2cc5d57b7800e324dffa01658048e4c9e34d85c4de15054a5f1",
+              "screen": "7830d41e78edf4cbc10200d830868bdccda112cb9d9510497f9c4063b13b4f6b",
+              "screenshot": "e156fe91644334cd8a74da71f9ad33b452231c988515d2c4b8e6d1ecbe355ee3",
               "file": "origin-main/exit-restore/restored.png"
             }
           ]
@@ -282,8 +282,8 @@
             {
               "id": "updated",
               "ok": true,
-              "screen": "d5971aee177c49fd32312cfa4a490f6746bf8bba2e626aad4dbaa1f982d06a84",
-              "screenshot": "a96c8cc26205f052f62f80db921b7326ec871c9864e7c6dc4ef730737816bf61",
+              "screen": "43cf993ecd13a34351e19a86506bc1bd566e827ad8e07705d042aeff04cb80e1",
+              "screenshot": "7a8efaed5b11d4f6ead4bf381a05de7f3abd0c261fb7b260544f3969a961e632",
               "file": "machine/update/updated.png"
             }
           ]
@@ -296,7 +296,7 @@
               "id": "inbox-wide",
               "ok": true,
               "screen": "27ec7a4608b3c9733a90fc893a9413f56e1e878e62e411765eda6e41cfaf34fe",
-              "screenshot": "b44a1551e42acf7534b9a697af8f2a28ba7d71384ffc3525576d09d10c95d041",
+              "screenshot": "a8861b5349dca896c3eb304442aeb49323a776102d01b9d73f6379e7b7def060",
               "file": "fixture/work-panels/inbox-wide.png"
             },
             {
@@ -421,15 +421,15 @@
             {
               "id": "waiting-approval-alert",
               "ok": true,
-              "screen": "c88a2a846ea5dc8bdc6c88776687c0c4e3e1c5d7e1e4277cd3c5c71a63947d8d",
-              "screenshot": "56277904471f17c4bd21ca00b7eafad694c652e9984ff85c355d13a606c05500",
+              "screen": "bdb7e5bdf61e5a3bf1d6a2a2382ad0be2db7983d903b6766ac2a0396bfc71264",
+              "screenshot": "b0901061a34613f51d98eaed99108e3e8d37a43313edac3b512e666df3f79b8b",
               "file": "fixture/work-panels/waiting-approval-alert.png"
             },
             {
               "id": "waiting-approval-copy",
               "ok": true,
-              "screen": "7a66ae27ff63b83179b97e6b264aa49daadb4806060bb2c71b077e538ae3b9e7",
-              "screenshot": "f4afcbbe08821fb8635cb0479cbcee8308851d8dd08a544b08ae483e7a40da74",
+              "screen": "b41b1928b196012fd3aefbc07912e15640d0d96f1267ec45928f34a86a22d1db",
+              "screenshot": "08b79f02b17b5691869e7c4f2033b7f9b80e02c0dd1e3ef9c9fb3cbb677a50f0",
               "file": "fixture/work-panels/waiting-approval-copy.png"
             }
           ]
@@ -442,84 +442,84 @@
               "id": "approval-prompt",
               "ok": true,
               "screen": "20fcc9bcb2366e82462116bafc358570cccf8d7c08a5cf52ebac9ed26f777099",
-              "screenshot": "700fa49e59d73bfc612d869dcd5fb0e30a3ee068c0a665dfe7dfdeb9962f5f35",
+              "screenshot": "16b826c979f1c5ad4af602bb2e2ee4540c03015fe0d86d438561baeb4a539ba8",
               "file": "fixture/approval/approval-prompt.png"
             },
             {
               "id": "approval-allowed",
               "ok": true,
-              "screen": "f5153235fa52f467c31d09bd2dc9f27a6480cf69627739718c011fe53b607fe5",
-              "screenshot": "faec2d160814dd03ad5df3d5946864716aa6f21d7bd58295af802d18bb2c04b4",
+              "screen": "faebc012abd24dc5ac3716c9160084dff4955952ea0f88096e0071485ea91e24",
+              "screenshot": "5526d3f547b930bda586fa058ef8b6dc5d30d2a952f3d29cd3aeac1a3c391eb0",
               "file": "fixture/approval/approval-allowed.png"
             },
             {
               "id": "approval-prompt-narrow",
               "ok": true,
-              "screen": "601b442f2414d2f129a6d3b3a348e9b027cf2e3c48d2a19f9b3aaae90c5da78b",
-              "screenshot": "dd7f6ed4da0a0f590f91ef62cb5e5bd0243046f5ede50b031ca5eb73d9e207c6",
+              "screen": "c3e06c2b2ce8fb10346a23a880dd6804456ba95b9d3d3786f6e18f2baa2e16ce",
+              "screenshot": "70cd2b55d366f9bc517ad112fef74b4663d66d4d4e1ea0d980dc53c043f225b1",
               "file": "fixture/approval/approval-prompt-narrow.png"
             },
             {
               "id": "approval-denied",
               "ok": true,
-              "screen": "970a7b28b1e670ba86ba195ced99392cc1ed5bbf9077240f16fea12cea262b1c",
-              "screenshot": "fe72458f8861a03afca1ac25dee5650df819d914dd79f81d17030e5ed0a5bde4",
+              "screen": "1751823d55e53dd9d0375bcf48c1ef513730e5d7f6e267e0a6c3f2cdbb457d0f",
+              "screenshot": "3051d2406a984a46d93366490bbdbea625af251fc28b49cb3ad1f928b5507872",
               "file": "fixture/approval/approval-denied.png"
             },
             {
               "id": "approval-diff-card",
               "ok": true,
-              "screen": "e45ff050cba7e531e23d9fb9b3af4be9c40597eab180c5ccb890a70da5aa075e",
-              "screenshot": "6f556492412e2ebaa274453f4fe6fc00b746f5951c9a42af481a2dfc4495b65c",
+              "screen": "83d3d22baa584dbc824b3b885bfc1dc75cd1cfd15e030f80520b5569fa21564f",
+              "screenshot": "ec9746bcab828398bc39242114eb966e1a65227fd50d70793418323b8924c71e",
               "file": "fixture/approval/approval-diff-card.png"
             },
             {
               "id": "approval-diff-scrolled",
               "ok": true,
-              "screen": "f2f9cef65b0e7a0b2260767de6e03b5dc9a293b186a9ffb28233bb8779b056ff",
-              "screenshot": "ad56100d3c56da4f09261e9cc28f60767f61623567f82a03c27c169deb29a68f",
+              "screen": "c8f582fdc0b29e75419106fb0acb8f1874faa79fc217931f7c60355ab544da30",
+              "screenshot": "5713ffd6cb28b34ec55fa3a4453b663c226c83e8cd3268334213903b37f53ddc",
               "file": "fixture/approval/approval-diff-scrolled.png"
             },
             {
               "id": "approval-denied-untouched",
               "ok": true,
-              "screen": "b7ef849f4c0519d648d3adf3f46250eb840c95a4b61f223847895eb2b9446203",
-              "screenshot": "c972b06ec3d710537a9ef1c9b7f1176ded88374d78998121b7cf4f8d1fb142d2",
+              "screen": "acd5114bf25a8438eb24256a3444783cbdcd614ab58735f1848e22b190d4684c",
+              "screenshot": "735d50f088ad7be174422bdc39850d1a2da6f2800c9c608db1479a74764b7cde",
               "file": "fixture/approval/approval-denied-untouched.png"
             },
             {
               "id": "approval-once-applied",
               "ok": true,
-              "screen": "dc03ccbec890c407cebc9461c8af859c2826aebd06e12351a56f643f092946dd",
-              "screenshot": "e45616af31c34e3a0ecaff216828b5bcf99c9d087641c4c9ba6714237c8b2b12",
+              "screen": "750892c0bd6e9b768537eba15317843049b844558a4d0e6b5e658f2ecb218740",
+              "screenshot": "36f70a8456b9ec67d706a8460499a90eb4bb6dbdc71b13b98aba1846e5da93d4",
               "file": "fixture/approval/approval-once-applied.png"
             },
             {
               "id": "approval-always-granted",
               "ok": true,
-              "screen": "7655a2e07c93dc8a5c129c255336ba5a8dd09485fbb91a4626e1ed343257e8ff",
-              "screenshot": "07983a133416c931c516daea754a73325bfb1f8002e0ae6cd08ebc66b6fb58b3",
+              "screen": "8973f84c215971d1ba3fc1d4adee0c7be4b7812e17bf59d3c26e761c582227f1",
+              "screenshot": "05331e45e3a8242cf1f1cd189588bbb4d6121f4a636e78bc752baa4427a903a1",
               "file": "fixture/approval/approval-always-granted.png"
             },
             {
               "id": "approval-granted-no-card",
               "ok": true,
-              "screen": "4c2625ae433655c55078f6ea7cfc9aaaa18c71fcda11cae8ecc4d6038265d612",
-              "screenshot": "6030474caf875e3ece1e28db83950f5f45b8b74040934824eff17958f21fb388",
+              "screen": "81aabf7dabed16714237f439a634553a8082464f99c38bacb316e204d40d35dd",
+              "screenshot": "3ae809b210d238090f5bcd1f9a7c2049c3de732680047b0780c0de8c8b807777",
               "file": "fixture/approval/approval-granted-no-card.png"
             },
             {
               "id": "approval-binary-no-diff",
               "ok": true,
-              "screen": "d98b5a9e9e34108feb72383ffc61f4dcbe7c2f1afdc2386e72dacb295807544c",
-              "screenshot": "2b59ad0eaeb36323e4850c7aff979b0a6ebb145cf821383e4578a975cc60f2aa",
+              "screen": "2a507ad105afa04011c09383fe2064c023e2585f5ff4d16415575480a51b6920",
+              "screenshot": "b880eb4edde59af4abd8f63b818858d7205a46fa411df870e8b3133f8e51a7d0",
               "file": "fixture/approval/approval-binary-no-diff.png"
             },
             {
               "id": "approval-grant-survives-session",
               "ok": true,
-              "screen": "97562a9ed1f151b5706f28cfa4fe03d0481576f26babf0fd81904c81c0e3e9be",
-              "screenshot": "244f699206815aa8a7b4c86f0f201c913195bef0bda17febe892fa8203f685e9",
+              "screen": "5603e1cf8dc80028bf62dd9c983b2bcab5bbdcc6afb3287923e91c70065b9c11",
+              "screenshot": "c19c39dd78eed6b6582bcfb60e0c93bdbea41ea060505accb9eec91360efcc00",
               "file": "fixture/approval/approval-grant-survives-session.png"
             }
           ]
@@ -531,36 +531,36 @@
             {
               "id": "tool-call-collapsed",
               "ok": true,
-              "screen": "b878e17cb93ceb5e2a4e47133399ff7ff2564e4d300ef74cbfd4da85b722f425",
-              "screenshot": "23fa4464e6bcab20c2933dd2a5d604f51b3612ae77458b92ae4071fd75973acb",
+              "screen": "c6dfa12fe96ad7776b0f3cee30cc11f908c9df013ef9f7aa3ba78a9a868ed9d2",
+              "screenshot": "7b03699014acb1480d6c16bc4b032178078d3ae92ecc5e4a0791f8518bdb9572",
               "file": "fixture/tool-call/tool-call-collapsed.png"
             },
             {
               "id": "tool-call-expanded",
               "ok": true,
-              "screen": "b878e17cb93ceb5e2a4e47133399ff7ff2564e4d300ef74cbfd4da85b722f425",
-              "screenshot": "23fa4464e6bcab20c2933dd2a5d604f51b3612ae77458b92ae4071fd75973acb",
+              "screen": "c6dfa12fe96ad7776b0f3cee30cc11f908c9df013ef9f7aa3ba78a9a868ed9d2",
+              "screenshot": "7b03699014acb1480d6c16bc4b032178078d3ae92ecc5e4a0791f8518bdb9572",
               "file": "fixture/tool-call/tool-call-expanded.png"
             },
             {
               "id": "tool-cards-collapsed",
               "ok": true,
-              "screen": "e5c14b55507bacc127499fe97f2fb6ab26e777fde1f5c7b8e5035b73e65ced42",
-              "screenshot": "892dc707f93b86f6d973925549daebfb0ca6aab1353f7e268e43e54078417fde",
+              "screen": "5eed1336be999600c4c5d01b0a4a0d87bbc0978352ec298bf23425923b44b56e",
+              "screenshot": "4c40c4156a83fc8b6c47b750c6d70685b52712e4a1ece62dd93f2750a87abbf1",
               "file": "fixture/tool-call/tool-cards-collapsed.png"
             },
             {
               "id": "tool-cards-verbose",
               "ok": true,
-              "screen": "33631f8079ce5da8d255bac7631f1a7bac1f9e9cd8d7a61c7e6b3aa35c5a3186",
-              "screenshot": "f00babc82041e58b43fce7b6e07426b7a334e681ca8e7bf025f1bad202db45e6",
+              "screen": "f2287a347e20c3a8bb8597ce137697ac60836ef6e8a6f3df105844e693c15a5e",
+              "screenshot": "9ec7ce7985eb92d6b44901de6b07523469f3470265f629249182e18381c903a0",
               "file": "fixture/tool-call/tool-cards-verbose.png"
             },
             {
               "id": "tool-cards-verbose-top",
               "ok": true,
-              "screen": "b43201296327207384b34b3e6d91207434cab53e434bd2ebd2eb6a8777f15c97",
-              "screenshot": "323dd6cc796dd44b8cc39d7cd4ad6226d62d64f2641d3c53ebf1503c5f5a97d3",
+              "screen": "1cc7c7bf125ec4558ccac1260907521dd4ac113fe0cc6a0b12ea9978a50461a3",
+              "screenshot": "5e9334678dd62cf6a9a53899f76f41a59515cad2cb91f18f1f28fc489f660a0f",
               "file": "fixture/tool-call/tool-cards-verbose-top.png"
             }
           ]
@@ -572,22 +572,22 @@
             {
               "id": "error-run-failed",
               "ok": true,
-              "screen": "047ac8aa9b478d631e38e909a50b05ee4d553ee7dd183c31222b3960d81f96ca",
-              "screenshot": "1e8eed8ed9b76067732223e4ed3ac1dbe802e9031d18154e8524768441f70a02",
+              "screen": "f77b2b5c6a1d192ad0fd7afd0f2281f369c191a1c68846c91170aa8e30ee956d",
+              "screenshot": "9646b9ed60c4dfd5f921958e644a2b1ccf8a4189b76f9c2c4ee430b57c651ea4",
               "file": "fixture/error-state/error-run-failed.png"
             },
             {
               "id": "error-retry-offered",
               "ok": true,
-              "screen": "3f4e1ac2590535f314c7b07f172012dc99284af93e06402512d800432a4360e8",
-              "screenshot": "86bb1981443bd608a680db480138dd2f64ba86083f8553417b498e2c31034091",
+              "screen": "fb6394dc31f784786d2a5793268766022f8b470703e3710bdca052e2cb84a2a6",
+              "screenshot": "1f43eec4527ebf89e19dc202256025c34d7654edd3f2947216389768e538f248",
               "file": "fixture/error-state/error-retry-offered.png"
             },
             {
               "id": "error-retry-recovered",
               "ok": true,
-              "screen": "e73d07cb02e5a9cd9caa6192100fe6396628de6a0452a8f958e40a22516c26a7",
-              "screenshot": "e04e78b9b0fc9479faf3ef1c0b5a039437d6cefdb8b479002ab521d121af74e2",
+              "screen": "e95947cac9916f08a211566f41f14233258b21431f51d8c6413520c217ca3c7e",
+              "screenshot": "a623c4b08969cf2d2b23cbb9032c90c6d6352ffcbe505832a36aa80f1a189672",
               "file": "fixture/error-state/error-retry-recovered.png"
             }
           ]
@@ -607,77 +607,77 @@
               "id": "api-key-hidden-prompt",
               "ok": true,
               "screen": "f5db98d73060e6cf263b229b9ab52552eb1430e4c7920deda6b583a153f7d992",
-              "screenshot": "00ed5102efe050efd25477f46c9b62dc6b38769355bc1033514778a486cc6e7d",
+              "screenshot": "b175056b09756854d2e252bd458fee049a2eee2025d39e5835dc420efafc6338",
               "file": "fixture/api-key-sign-in/api-key-hidden-prompt.png"
             },
             {
               "id": "api-key-tui-started",
               "ok": true,
-              "screen": "62152f575dd0bf72b67047a12cc8e6be6601fb67dc0e4e1b00a8f491c78d3a05",
-              "screenshot": "1204f59574efc688140786cdd3c2f3b102004c9dd225f39e08f781e171eb095e",
+              "screen": "b646d2912edad2a8cc8b9708460d39582e8210cebec5a816db78bd7c458eb511",
+              "screenshot": "fc7f7d88a4051c66eb1f296d39cf5489716f50026e62edd10dbf53411f16ba3f",
               "file": "fixture/api-key-sign-in/api-key-tui-started.png"
             },
             {
               "id": "api-key-chat-refused",
               "ok": true,
-              "screen": "9d20bd651b4710449b99b9ea12c5ec6d3671e9b151742020bf08e4ab00e8f4c3",
-              "screenshot": "e15a2f19619dc8f3bfc51bbc85a944a64f578543d5ab39e915a6c93de6be460f",
+              "screen": "10cbd1a6ef67eb4976e2a269cc745f11a9bf81284c4e46ff544e760506a7752d",
+              "screenshot": "e1e316c0373353d7d7f93d261c718c82b471884f8a3176ba50ffabc39a2085d1",
               "file": "fixture/api-key-sign-in/api-key-chat-refused.png"
             },
             {
               "id": "api-key-command-refused",
               "ok": true,
-              "screen": "3ae6319764a2ccf3ec61de9096e7ecc5fbe66ecdf1b1641a11e23583204dbaed",
-              "screenshot": "e06aba9a1b7da81cd46923fa8675b85b9cb5eb4487c50f266288f772ed932a4b",
+              "screen": "09e021ecbd6a2a083ad75d10e26089843859c6ccee29efdc8d1445b62be245d1",
+              "screenshot": "2abcfef2e76ca45ea3f466cc4e9ad3bc11e0dbce70b63d1c3d1449ef457cc8fa",
               "file": "fixture/api-key-sign-in/api-key-command-refused.png"
             },
             {
               "id": "api-key-whoami",
               "ok": true,
-              "screen": "16781e3843c7373ba44962635999b8f6d940d44457ca22b821c93b3e435cb1e3",
-              "screenshot": "ccd209e7e2be4154b5648dcca228897261755be8660fd01741b5f0eb5f956cd3",
+              "screen": "159de64180dd5e2206ec612ee8e3ffeda5094a6a9feec9ced738b98624c98875",
+              "screenshot": "788b86c45e24b5d509fa656a6ba124b1503a8c07f7fc63df408d7ccdf69e00dc",
               "file": "fixture/api-key-sign-in/api-key-whoami.png"
             },
             {
               "id": "api-key-scope-refused",
               "ok": true,
-              "screen": "b6f5fd96da11ca35ad7c8a2104d6812401f12413a5b8856faf80fa28f4f87a56",
-              "screenshot": "1a5277b3ec41f326d0aeef506f4b715259d7c6f7dabf037b6a54b2a3fbb60c96",
+              "screen": "f649d306c6662e1be85090e4606cfa6e6b6bdde8ca6bc47fc501981cfa3d590c",
+              "screenshot": "eca77dbf8361eab4ebab69623e2911bd7b2e19363de75c9b41fa5b51808948af",
               "file": "fixture/api-key-sign-in/api-key-scope-refused.png"
             },
             {
               "id": "api-key-session-restored",
               "ok": true,
-              "screen": "62152f575dd0bf72b67047a12cc8e6be6601fb67dc0e4e1b00a8f491c78d3a05",
-              "screenshot": "1204f59574efc688140786cdd3c2f3b102004c9dd225f39e08f781e171eb095e",
+              "screen": "b646d2912edad2a8cc8b9708460d39582e8210cebec5a816db78bd7c458eb511",
+              "screenshot": "fc7f7d88a4051c66eb1f296d39cf5489716f50026e62edd10dbf53411f16ba3f",
               "file": "fixture/api-key-sign-in/api-key-session-restored.png"
             },
             {
               "id": "api-key-login-picker",
               "ok": true,
-              "screen": "b5b433908f149a624b91e9d7aec7adf08bdbae6ef7e7bc45bdb895ee867f7ff9",
-              "screenshot": "a4173bdae5b2c9b29f37fdc8f7c2c5143c50d56f9d7ba22a9d1debeb5a1b625e",
+              "screen": "c0ee1d1e421aa32385f04b54de4c34e8756d8210c6467b2fffff4ac0df98fd8f",
+              "screenshot": "a7e620a780258c747e54903aae1b2d20a0b4e7e252df09f7d1b9aab895e450bc",
               "file": "fixture/api-key-sign-in/api-key-login-picker.png"
             },
             {
               "id": "api-key-panel-masked",
               "ok": true,
-              "screen": "9233578b7046a56cfd8bd4b86c6ab41d467de0fff13f82251b89029b63f44e30",
-              "screenshot": "4fffc3e2b2637f4451a7edd44373b640115422a38cb1ebda43b58520e9b1929d",
+              "screen": "760230a4391aa4460db52005e730434aabe2b54f3ad8d22f96a18a9999e15194",
+              "screenshot": "5ee6bee11e4aa697c43ab9384ba6eef012b40ad9bd8fba081ce53fab9a40e391",
               "file": "fixture/api-key-sign-in/api-key-panel-masked.png"
             },
             {
               "id": "api-key-revoked-refused",
               "ok": true,
-              "screen": "6c0ed2eb7e41536a15f9c100c9c94d14d2d0358a1431f2377ad43d18c715f324",
-              "screenshot": "5db6ffa74d7f8144d8dbe56d1c181ed898e9fe483d478893551f471d743fe450",
+              "screen": "cb88c3a1922e4c6fa87ac15d0b76d14db461f68ed1f6ecea1dbd4419d7233b5c",
+              "screenshot": "e1a8c31aba5705b3aa20cb4bbd8cbcf753f733cee96ff0d7bf8c69e47bb25a37",
               "file": "fixture/api-key-sign-in/api-key-revoked-refused.png"
             },
             {
               "id": "api-key-rotated",
               "ok": true,
-              "screen": "938752adb3f9229e4aad0422fe076c1d101117dca46e28355d04b72a52c54e23",
-              "screenshot": "47c72d397662c9e8f3f46c4e9161333d10ef953ebc9ddd770e1081bf20add0f7",
+              "screen": "8492ae84fd0bd85e680e9c5d950f83bc496691197b2fd6c6a5b1807aaa035232",
+              "screenshot": "39d93e12968e57f2fbcf512b8d23b07e8a0def64c015054cd27bbdb2e481fb95",
               "file": "fixture/api-key-sign-in/api-key-rotated.png"
             }
           ]
@@ -689,43 +689,43 @@
             {
               "id": "settings-editor-mode-choices",
               "ok": true,
-              "screen": "42c567179c37f7d510aadd924c1634485fee710e7e16ca4a127faa25117517e8",
-              "screenshot": "c63ea18fac742a0f8c75349dd3befad3324245f259128fcb95104d75a69647ae",
+              "screen": "fc4d11827944799afd7877699004f76ae7242e0fff667d891c05859bb1604add",
+              "screenshot": "72e23aeada614c79f8245ac7ced97cc48eab7b389f7c0f7f2443e41d441f4dd9",
               "file": "fixture/settings/settings-editor-mode-choices.png"
             },
             {
               "id": "vim-normal-mode",
               "ok": true,
-              "screen": "e21b9f0687a48fe7e7e21c2a09516e7e98c571e9e3e6c4ba16549f934c86986e",
-              "screenshot": "02e3d70ed1d8e5e918fd3441a8e357c6cd6598dccaa63b9b5c0f985552a95a34",
+              "screen": "bc6b1de6bcdf8d8b0dadee9411f6544d1164cb08971057c5ce791b9d82cb9aa5",
+              "screenshot": "7694d48b81a22b4753c5e68730beeff8a4958bb90d7993a76cb2654985494267",
               "file": "fixture/settings/vim-normal-mode.png"
             },
             {
               "id": "vim-insert-mode",
               "ok": true,
-              "screen": "96689323f4e642d7f82ba8717c2d460a2250c93d2bc2fe4b6e1f9af69ae7c786",
-              "screenshot": "d989b4a2bd7f94982a47a6e1ddcfd5f575889b5cf841c284ad858b74a7bc9b11",
+              "screen": "0ec43f7a2c2e7912176315db75ae2a0c346237a3ec4cbaf1f9666052f5448fe4",
+              "screenshot": "c4a3ec4c824ceaede3dbfca92bfac5e973141f64c1f0b1ec029bd8780e1436d1",
               "file": "fixture/settings/vim-insert-mode.png"
             },
             {
               "id": "header-scrollable-at-bottom",
               "ok": true,
               "screen": "c40b8b052f568627b44c876c1b1c6547f9b8d014dedbc4eef2d7f1053c93fd7e",
-              "screenshot": "fbf83e672f22bd71fa1183f16989519f1d1b9309d67d60770d8afd1284574c7f",
+              "screenshot": "2fe340cf23d8621561c12ab6023514f5b8daabcaad32a29247d728496c26d76e",
               "file": "fixture/settings/header-scrollable-at-bottom.png"
             },
             {
               "id": "header-scrollable-at-top",
               "ok": true,
-              "screen": "4d23c57acbd2ae09cd143ed61cc04d99db621628c9e08a2272428c737fae60d4",
-              "screenshot": "390ad9802986c8b1a1d7761608acf4b491fc3607c6f6c42c99b0b072eb251c93",
+              "screen": "703e5e813affac95ee39ca14b8f986cdfd8df348831aab98cca1d786acba0267",
+              "screenshot": "17924da9ad7cbb146e0d551119b8847ddeb65d162c7d4e860d5729103029cd5e",
               "file": "fixture/settings/header-scrollable-at-top.png"
             },
             {
               "id": "settings-persisted",
               "ok": true,
-              "screen": "5bbdfb0707a1c36194dd5323ed2e893c11665cb4859aec9540dab12df637ec01",
-              "screenshot": "583d72693a5b374dcc85ded96c7b6f370f4bd15687c3c475bd47bd6e0db4f86f",
+              "screen": "156b5c577f5cfb0af2ee12f4e54a1733e621563c8a480ef263ac888f5d81482e",
+              "screenshot": "dc2b851369755bf9c65e7a45d252d22e37d527bd242361a237c9e1614302d032",
               "file": "fixture/settings/settings-persisted.png"
             }
           ]
@@ -737,22 +737,22 @@
             {
               "id": "exit-resume-hint",
               "ok": true,
-              "screen": "4980dbee2c30b7e8535f7482d6e03284901726c7adf88440c8f0fa7baa21f960",
-              "screenshot": "e68a8a5ab0e39cb2a2929a2975441ee6579ad399d58837e82d5f4d2c37f0c9b3",
+              "screen": "6810dd29b15acfd0c8ebcc588f3e52e9b54851323bd6206f38e04b417d47f5c8",
+              "screenshot": "63d9d0d4feb19c6e601e856c7b2c4a45bf2fd0731a70e3304c13352020189126",
               "file": "fixture/resume/exit-resume-hint.png"
             },
             {
               "id": "exit-resume-resumed",
               "ok": true,
-              "screen": "9a3088e50d660b675265651f58eed11b1275f3455648814b421f60318b86754e",
-              "screenshot": "7cfad70c9ade867f07ec7d39845d003ea4b30d844a2baf46e83f591725a36a15",
+              "screen": "1d2337a4c683c361e27d2ead58cf39571cb34763d03281f0d94951f26426edd4",
+              "screenshot": "0eae069be81fcf4e625ad82853962bab0027d3ab7ad8f84f845fa4c322d24df1",
               "file": "fixture/resume/exit-resume-resumed.png"
             },
             {
               "id": "resume-prior-session",
               "ok": true,
-              "screen": "f3155c1b11ed26072bc5d1af869503407d55c5e8e37ff4ce65ac60fd7c0f9010",
-              "screenshot": "326803e674ddcc0657f535ace8a70425348cb1ec7ca406ccd737e549d8f596e1",
+              "screen": "366ae093ec4cb74fdb1fac5759ea1c3b44f460572730bd1ab2186da4c8c974da",
+              "screenshot": "fc294d24a556b05455029368221416bda3e8de46e9e39cdfa63b9c7d014d3257",
               "file": "fixture/resume/resume-prior-session.png"
             }
           ]
@@ -763,7 +763,7 @@
     {
       "api": {
         "ref": "origin/development",
-        "sha": "d3f14373efaf7b3da2c6a3b0bd116b32c211c182",
+        "sha": "7c0e96f20622176e1067b8790fb4d28f09ee9f9d",
         "cliApiProtocol": 32
       },
       "commands": {
@@ -781,8 +781,8 @@
             {
               "id": "first-screen",
               "ok": true,
-              "screen": "81173fd72b7a0bbf8bcc8166e5df5ee1e9160e302797d8691001c936b8c02e24",
-              "screenshot": "c2ea866f193e5e44a01935afd6fe62f459e7cc63949c0675c81334aa540929d3",
+              "screen": "fd11f8187aa733839ce682acc784a33a2897fd9c3081796d59967ff4c44c93b6",
+              "screenshot": "a491ca85c677a7a8d1180a6bde82ae29296d5b7f1310c2f3435ac610d0efef95",
               "file": "origin-development/first-start/first-screen.png"
             }
           ]
@@ -794,15 +794,15 @@
             {
               "id": "signed-in",
               "ok": true,
-              "screen": "d34f3a70e799c56533297940ad2e8356bd114aec011f9dec468781fda511d09b",
-              "screenshot": "dc4013b0e6e844dbf6e5035cfa920d0110aef21b64428e5de15579688a22a668",
+              "screen": "381c5477c30008695f38a747f373476669083a4da2bbd03ae852e6f6e37837a2",
+              "screenshot": "4f9b678e63064e0df45c8ba902ed51e84f32abc4208bdc35226af4b7fe1782aa",
               "file": "origin-development/sign-in/signed-in.png"
             },
             {
               "id": "whoami",
               "ok": true,
-              "screen": "fec50fbd96653605906b0ecc68c7f9eeea4f1abd9b666f1c82a35cb7f9d47454",
-              "screenshot": "3d1fe1d2d65a12ccf12d8f5d9f0365b37ffee2f682f64f8bf003b4cbaee085a5",
+              "screen": "f6fa03a249e99d5d2ab9c791f535292405922c65f4065a3289aa3a103ec226a1",
+              "screenshot": "4d5dffeb162d9e80bfd4fb203fe876fc3e7b39f6915d46a9702425d564175dba",
               "file": "origin-development/sign-in/whoami.png"
             }
           ]
@@ -814,22 +814,22 @@
             {
               "id": "trust-question",
               "ok": true,
-              "screen": "5350da22cf35514a0e7167bde9023943188c1156e8ed3ba31567ebcae17f9b9f",
-              "screenshot": "8e0110a01ff99b9abfed9979ef8256c933bae1d487cd04a1b85983debe770fef",
+              "screen": "30a69c1995382472356729ed25b2926766f51ece262a0390603cf4d3bb3f2d14",
+              "screenshot": "8e6d7c4395584c40da69e035c7675171daac0cb95cfc036493b0a6e72fba2a0b",
               "file": "origin-development/message/trust-question.png"
             },
             {
               "id": "ready",
               "ok": true,
-              "screen": "81391037bb738ed795365763995c177db98868f5d61557c7ace75948732abc06",
-              "screenshot": "3225031a233fa320717c1e9a65fbe03cf8109021c406f436dda121c6d3aefb67",
+              "screen": "8379c656d76ff142dfacab8f0757bde156978584af3c0503ebca3da87a76cc85",
+              "screenshot": "d680a8704a2b03c044b4ff8de91ca89380babc2f5d3fb434c03b8203834c1786",
               "file": "origin-development/message/ready.png"
             },
             {
               "id": "reply",
               "ok": true,
-              "screen": "68609e6e2de7e9b714313337b4351c32790316197fd95016e24b159b3dd4fa92",
-              "screenshot": "0e30d375bedf0577053ba43e34c952168d379e3413b431ff3d1ba053c43039f5",
+              "screen": "709d5beb6b3052298f186728bc8d2a5e019b304128f700aa6e6221df146da1ad",
+              "screenshot": "c8273226172e1568e8f07f88616098f1f3a2e60d0fc54a93f473d6a5bdcdfcca",
               "file": "origin-development/message/reply.png"
             }
           ]
@@ -841,85 +841,85 @@
             {
               "id": "palette",
               "ok": true,
-              "screen": "059ce33034ca1f57b0159ff9a3c39a015e495685d3b13ecc5c8f28845cf961d0",
-              "screenshot": "da8a405ee9479bac97ee662b27e21b0520b2399ecdc792cb25271e7efcc36da4",
+              "screen": "a44ec0d5804ff15690fa5560a25f06b8fae99d2020e689d1f408250a102744ab",
+              "screenshot": "e30715a24247e6b299a9087f1cb1374969e5384d5aa32f05e47482dffdd8a7fd",
               "file": "origin-development/slash-commands/palette.png"
             },
             {
               "id": "help",
               "ok": true,
-              "screen": "7121d9a9cf954309f2153cb6703d4afb13c13b3c969fceddfafde6cb66063143",
-              "screenshot": "7f038395aade86eea65a657165f2267d4c9809f8feeb5fc3e939dcc1890bf2f1",
+              "screen": "f28a9899507de36586c953ddc67272acd754c445141b7746b9d4de2e13823df2",
+              "screenshot": "22994d1c3dbce50880bdc6948802a3dd86524f99af826f41e9682385b9a6a623",
               "file": "origin-development/slash-commands/help.png"
             },
             {
               "id": "inbox",
               "ok": true,
-              "screen": "3411b00fbd7296ceaff7053650e06ca42f07c46fbbb88ffc1ddf99206cbc630e",
-              "screenshot": "f183b5374b776a38735c0ad938347a274523fa4ba2983086d437a0a20a2049a7",
+              "screen": "a54caf07ab0cd1f0771cb5a44fd1ae14734c0a834ee31ff2c398ad465d11268f",
+              "screenshot": "a79a9fbe9ff45e47ff2c1c631291fbfbcc1e3a19be4ded6935920121aa489ff5",
               "file": "origin-development/slash-commands/inbox.png"
             },
             {
               "id": "memory",
               "ok": true,
-              "screen": "862321026f82ebee7f9860f818332c4a4b8882385e466fe647b24f3854938db6",
-              "screenshot": "988991091ac9681600474d7a9b88c7a1fc6fb4706a90d784257d3a8ab48b9aea",
+              "screen": "ef107f1cee9837b6d0bd752f8eb33abad897038d31fb93c653e59bb08fa23190",
+              "screenshot": "fc5c6e3d6c5f5f49c2dec53fe29068690f6fd1669cae5e223fd65449709009ab",
               "file": "origin-development/slash-commands/memory.png"
             },
             {
               "id": "files",
               "ok": true,
-              "screen": "3646cca6e9be394f1f3c6376406e859ec15dbecc9d4f2edf0a0b42e22efd269f",
-              "screenshot": "49116a3b882cd59343ef71b2c1de404414c241826efe0dd8b34c26ceacaed88a",
+              "screen": "327c7eaaa1939c43c76f4ea3a3972e16ea5b26376fc41746cf0c9537a415f807",
+              "screenshot": "a5e2ad276b63633e98615ca93cf700ece1c60c5740199ba2f3499921f4f49ab5",
               "file": "origin-development/slash-commands/files.png"
             },
             {
               "id": "share",
               "ok": true,
-              "screen": "a67b2cd3ea5731f50db4e871fa1de6517b6aad5e0bfc3d85f130a977f70cd7a0",
-              "screenshot": "c44d69cdf116f30e33bbf11544b5c22d50adb8421f59160b1030de70f1f5e695",
+              "screen": "b323780f1e733b1b5176c4b3d3c2194beb224ef5351314f76a6dfb015529f377",
+              "screenshot": "d2fd60181b26b391b8445848a3bf388f5a0e1067238884c0e1f76c0169db6377",
               "file": "origin-development/slash-commands/share.png"
             },
             {
               "id": "model",
               "ok": true,
-              "screen": "38a0d26f05ccd4ca7fae305e74a2646aa5e898ed70358d6e2637f433e01ddef7",
-              "screenshot": "0674d4a997741d4e9b5843363b98a9c9a12c5d412b4f5e0b516d81d2b6f16946",
+              "screen": "671fcfb043bd320bfba879146552e8f2f058fce044024f4b79c1a9b78c1e0405",
+              "screenshot": "77222018ccedf9d2fb89d8515a1b9320d92d6c93371d3651c4461089ccc4197f",
               "file": "origin-development/slash-commands/model.png"
             },
             {
               "id": "mode",
               "ok": true,
-              "screen": "bbabec17f854c5fa3a4787392bfcc6d002a9652f052dc4d875793c59166c7e74",
-              "screenshot": "e02c8ec57dd64c95c3ba0363437de6180e777473413bebf4e16a75e1d4b22bab",
+              "screen": "2ffb8a708017cd8b427a9b59619356d8dcd4ac7ad06bf6a7c01562674ce924ed",
+              "screenshot": "abef65fc6b178ed10c4875dd0e1fe00584538a85f622021b18496b167f1a1524",
               "file": "origin-development/slash-commands/mode.png"
             },
             {
               "id": "sessions",
               "ok": true,
-              "screen": "678c812b8890f419bc47a5e390f2f6a437115436885309eb9c807326e912570d",
-              "screenshot": "0e74401718de64054982b23105197d73a847362a140cb2cb21c8bf3223d0b0ef",
+              "screen": "6b634174b21fa7b50b7f8f949b88bacf6f37a3d9533b23542ffa81ef80760b1c",
+              "screenshot": "9d5860d6eb5b4c7e07d9ae395fd8d1527d648c0d1b37b925526ae8a76f745acd",
               "file": "origin-development/slash-commands/sessions.png"
             },
             {
               "id": "usage",
               "ok": true,
-              "screen": "2648e5f9a697d2cd7bf0bf67ba28d55a4319e4272b9fe9fe2c121d0416231a0f",
-              "screenshot": "97152d78993ef484f45a38f7b47238e1697f88f7394d90442f5416eb9cfff062",
+              "screen": "4a6c18cdcae00c105e1eedae972fce678d3aa249f6796ea9ecb7d67af2f5a774",
+              "screenshot": "34681c82b0bc925e8c3148cbba6fdcb5e3b1a05394e899aed7d8fc01e929c2ca",
               "file": "origin-development/slash-commands/usage.png"
             },
             {
               "id": "settings",
               "ok": true,
-              "screen": "9c21a20080e9d76e18cfc37344fecff605c4d4a2234d7119ff1d27a3b0b84baa",
-              "screenshot": "81c4ac58b5021d6129b7394cdbcc4003d99ebd9e71d1bddfb99715a148a6c178",
+              "screen": "f3f2d0cc33ae935a57f00f95e09c52632d6a8ea548ca6cae656c98ca60564b0f",
+              "screenshot": "c982c90be96f4e632060125cdc887e75d7d694707254a6650c3e372d43fef28c",
               "file": "origin-development/slash-commands/settings.png"
             },
             {
               "id": "update-check",
               "ok": true,
-              "screen": "7ceef0b9210e7f79eca61195662e341bca5eb7c9e06b2710aceac7a446c35f6a",
-              "screenshot": "0b26f8bad9e92ff6951216f532e3837434433b2b5094ad05f2322c56fcc5c917",
+              "screen": "1f42004d6cc7ea4046d0a7c71c4ddf0ce7eb334f84d43d74f1538c82f90cbb12",
+              "screenshot": "2deff37d298a6ce504deca18cb07587b1bcfbe986ee752b6da7b1525b8a87e33",
               "file": "origin-development/slash-commands/update-check.png"
             }
           ]
@@ -931,15 +931,15 @@
             {
               "id": "narrow",
               "ok": true,
-              "screen": "809839e0b092da2e8249ba97af4032d39fb680755ae1362dae2ea9cf3339cf63",
-              "screenshot": "a318ed413252f8ecc6ef647c1f2dae995a71b79418ef8741e56bd34c49434146",
+              "screen": "08f9b7158206ae80d7683f8079d7a26e183473e4b51690de8b15db5d430d0957",
+              "screenshot": "1e87c9f8e6e2afb9868365346b48bfea54763acd10ff70c2caee2c179dd90f50",
               "file": "origin-development/resize/narrow.png"
             },
             {
               "id": "wide",
               "ok": true,
-              "screen": "1a980cfa217a5a02820355797717d4d0b1cc3d9d1426be200c3072a96b06348a",
-              "screenshot": "7c986fcc5805cbaa29846bee70a4e3f18c1d55d2b3c1fbde7d18657eafab24e2",
+              "screen": "8932ddc897c45a7abb34664f43af1bd8b2c1d52b618f415f70d905b30f3f5fd5",
+              "screenshot": "69187bbb8784874ebc4e1e7d66ef7bb6f043503609bd76b2a7139f895dd1f54e",
               "file": "origin-development/resize/wide.png"
             }
           ]
@@ -951,15 +951,15 @@
             {
               "id": "wheel-up",
               "ok": true,
-              "screen": "a894a7498c04a954e05f59bce969901d3613c676acfdfbd5654db40c34b0481d",
-              "screenshot": "6caa2f97dac01e31567b629e70137ac2db21271116d4d725dc149b4f306d7726",
+              "screen": "32e51b197ae3da234516ab1be6f2b888e301c1f2c25a24c6c7bf7554cc623f06",
+              "screenshot": "675b670e972a54494f6911324888759d79ce6f44487a9caa4e217003d5f0a41c",
               "file": "origin-development/scroll/wheel-up.png"
             },
             {
               "id": "wheel-back",
               "ok": true,
-              "screen": "7ceef0b9210e7f79eca61195662e341bca5eb7c9e06b2710aceac7a446c35f6a",
-              "screenshot": "0b26f8bad9e92ff6951216f532e3837434433b2b5094ad05f2322c56fcc5c917",
+              "screen": "1f42004d6cc7ea4046d0a7c71c4ddf0ce7eb334f84d43d74f1538c82f90cbb12",
+              "screenshot": "2deff37d298a6ce504deca18cb07587b1bcfbe986ee752b6da7b1525b8a87e33",
               "file": "origin-development/scroll/wheel-back.png"
             }
           ]
@@ -971,15 +971,15 @@
             {
               "id": "drag",
               "ok": true,
-              "screen": "b51dd63e2bf75dab585353cc1011922e92f72b08541f55a5af1a5421576b6130",
-              "screenshot": "aed5408381d7d06be5cfcdfe024f19720de84eaad43ec01e24cb984782e36a18",
+              "screen": "c7d84b5362146650d8dbceb982a39cf1d157a84894ec226d34c8aaef27705907",
+              "screenshot": "2271160b5fd85739249d35be8d0a88f49d8b654b7d80ac0b8cf6ac65c8b0d402",
               "file": "origin-development/selection/drag.png"
             },
             {
               "id": "after",
               "ok": true,
-              "screen": "036916d6b88c709380af178c3d1fd0658a6a033176e530cf63a4a43b26f0da8a",
-              "screenshot": "827771c059304bd8825fcb476bbd8056f299eddc949c7ce1e27415c2d57eeb58",
+              "screen": "c707efe113be3a59d680536de4b5795f5ee9f230e152e455b8dbf0ba2fea17f5",
+              "screenshot": "f02e2e4dc3afdec19f848c622153f72871bdac498bfc11b6b13a93305afb0a8a",
               "file": "origin-development/selection/after.png"
             }
           ]
@@ -991,22 +991,22 @@
             {
               "id": "stored",
               "ok": true,
-              "screen": "b14dd4d666cd42b98d3c7cc7ffc818467366619ab16a05128af8a3955686c3c1",
-              "screenshot": "9e27c57d33d913bf989842f2b45d70db43019e8e442d7bb1173fd13063aba98e",
+              "screen": "bdadb49f1d5d5f05b0b61ea7d9338b18cc0e02928abd654ce465541a044cf064",
+              "screenshot": "c3de055131bfa253585399e25ea42ad90ca273f46d4a0881b1fe6a5420b2b463",
               "file": "origin-development/preview/stored.png"
             },
             {
               "id": "downloaded",
               "ok": true,
-              "screen": "77faa86fdd0eeb01e73e300bae6231f2efe6736eb83052837f1f1d7fa252449f",
-              "screenshot": "431b45ae4c2a12fa463d090901d2e835d0d2a75ab3ab74508cbdcc73370b6d06",
+              "screen": "2952469921c9197a02b1df12d4d8b7f24a52d6491d65de4162f2682c6aae1a3f",
+              "screenshot": "80f2954dab58db941fb410c61f8a04cb991fbf436b743318b3a13abdf58f89f2",
               "file": "origin-development/preview/downloaded.png"
             },
             {
               "id": "kept",
               "ok": true,
-              "screen": "874b4d6a21756810016f6a015c1aa4470bbb3b80e482cc7ee63dcf5e78a26136",
-              "screenshot": "71dcf713f93c12181138d1369a7d80689088a0279fd5ab0013c7b573350e76c0",
+              "screen": "0b8a87eaad0f956fc1751bc9ed406d8717cf1f02b7c770ef240ae159c1ae46bd",
+              "screenshot": "06b9e765b651c337cce5d1e8b05e55fe359cf80bbd18ac9113c9b7f32463204d",
               "file": "origin-development/preview/kept.png"
             }
           ]
@@ -1018,8 +1018,8 @@
             {
               "id": "restored",
               "ok": true,
-              "screen": "69172aa025c710b6a994157e80e423b8e0feee714029d0d3f5a940c65e565ce0",
-              "screenshot": "3c349252603d7af9fba54b2d0fa6f66aa6cb723af3720299ccb4c6d06b43a166",
+              "screen": "a155f7f53621ce480b39131e3fcdaf66214bce0cdbe0009acf8909c25b90ddc5",
+              "screenshot": "6acff8c950049618e274e1852c84bc20c11c83d8a8396216d230232c38d7dc78",
               "file": "origin-development/exit-restore/restored.png"
             }
           ]
@@ -1031,8 +1031,8 @@
             {
               "id": "updated",
               "ok": true,
-              "screen": "d5971aee177c49fd32312cfa4a490f6746bf8bba2e626aad4dbaa1f982d06a84",
-              "screenshot": "a96c8cc26205f052f62f80db921b7326ec871c9864e7c6dc4ef730737816bf61",
+              "screen": "43cf993ecd13a34351e19a86506bc1bd566e827ad8e07705d042aeff04cb80e1",
+              "screenshot": "7a8efaed5b11d4f6ead4bf381a05de7f3abd0c261fb7b260544f3969a961e632",
               "file": "machine/update/updated.png"
             }
           ]
@@ -1045,7 +1045,7 @@
               "id": "inbox-wide",
               "ok": true,
               "screen": "27ec7a4608b3c9733a90fc893a9413f56e1e878e62e411765eda6e41cfaf34fe",
-              "screenshot": "b44a1551e42acf7534b9a697af8f2a28ba7d71384ffc3525576d09d10c95d041",
+              "screenshot": "a8861b5349dca896c3eb304442aeb49323a776102d01b9d73f6379e7b7def060",
               "file": "fixture/work-panels/inbox-wide.png"
             },
             {
@@ -1170,15 +1170,15 @@
             {
               "id": "waiting-approval-alert",
               "ok": true,
-              "screen": "c88a2a846ea5dc8bdc6c88776687c0c4e3e1c5d7e1e4277cd3c5c71a63947d8d",
-              "screenshot": "56277904471f17c4bd21ca00b7eafad694c652e9984ff85c355d13a606c05500",
+              "screen": "bdb7e5bdf61e5a3bf1d6a2a2382ad0be2db7983d903b6766ac2a0396bfc71264",
+              "screenshot": "b0901061a34613f51d98eaed99108e3e8d37a43313edac3b512e666df3f79b8b",
               "file": "fixture/work-panels/waiting-approval-alert.png"
             },
             {
               "id": "waiting-approval-copy",
               "ok": true,
-              "screen": "7a66ae27ff63b83179b97e6b264aa49daadb4806060bb2c71b077e538ae3b9e7",
-              "screenshot": "f4afcbbe08821fb8635cb0479cbcee8308851d8dd08a544b08ae483e7a40da74",
+              "screen": "b41b1928b196012fd3aefbc07912e15640d0d96f1267ec45928f34a86a22d1db",
+              "screenshot": "08b79f02b17b5691869e7c4f2033b7f9b80e02c0dd1e3ef9c9fb3cbb677a50f0",
               "file": "fixture/work-panels/waiting-approval-copy.png"
             }
           ]
@@ -1191,84 +1191,84 @@
               "id": "approval-prompt",
               "ok": true,
               "screen": "20fcc9bcb2366e82462116bafc358570cccf8d7c08a5cf52ebac9ed26f777099",
-              "screenshot": "700fa49e59d73bfc612d869dcd5fb0e30a3ee068c0a665dfe7dfdeb9962f5f35",
+              "screenshot": "16b826c979f1c5ad4af602bb2e2ee4540c03015fe0d86d438561baeb4a539ba8",
               "file": "fixture/approval/approval-prompt.png"
             },
             {
               "id": "approval-allowed",
               "ok": true,
-              "screen": "f5153235fa52f467c31d09bd2dc9f27a6480cf69627739718c011fe53b607fe5",
-              "screenshot": "faec2d160814dd03ad5df3d5946864716aa6f21d7bd58295af802d18bb2c04b4",
+              "screen": "faebc012abd24dc5ac3716c9160084dff4955952ea0f88096e0071485ea91e24",
+              "screenshot": "5526d3f547b930bda586fa058ef8b6dc5d30d2a952f3d29cd3aeac1a3c391eb0",
               "file": "fixture/approval/approval-allowed.png"
             },
             {
               "id": "approval-prompt-narrow",
               "ok": true,
-              "screen": "601b442f2414d2f129a6d3b3a348e9b027cf2e3c48d2a19f9b3aaae90c5da78b",
-              "screenshot": "dd7f6ed4da0a0f590f91ef62cb5e5bd0243046f5ede50b031ca5eb73d9e207c6",
+              "screen": "c3e06c2b2ce8fb10346a23a880dd6804456ba95b9d3d3786f6e18f2baa2e16ce",
+              "screenshot": "70cd2b55d366f9bc517ad112fef74b4663d66d4d4e1ea0d980dc53c043f225b1",
               "file": "fixture/approval/approval-prompt-narrow.png"
             },
             {
               "id": "approval-denied",
               "ok": true,
-              "screen": "970a7b28b1e670ba86ba195ced99392cc1ed5bbf9077240f16fea12cea262b1c",
-              "screenshot": "fe72458f8861a03afca1ac25dee5650df819d914dd79f81d17030e5ed0a5bde4",
+              "screen": "1751823d55e53dd9d0375bcf48c1ef513730e5d7f6e267e0a6c3f2cdbb457d0f",
+              "screenshot": "3051d2406a984a46d93366490bbdbea625af251fc28b49cb3ad1f928b5507872",
               "file": "fixture/approval/approval-denied.png"
             },
             {
               "id": "approval-diff-card",
               "ok": true,
-              "screen": "e45ff050cba7e531e23d9fb9b3af4be9c40597eab180c5ccb890a70da5aa075e",
-              "screenshot": "6f556492412e2ebaa274453f4fe6fc00b746f5951c9a42af481a2dfc4495b65c",
+              "screen": "83d3d22baa584dbc824b3b885bfc1dc75cd1cfd15e030f80520b5569fa21564f",
+              "screenshot": "ec9746bcab828398bc39242114eb966e1a65227fd50d70793418323b8924c71e",
               "file": "fixture/approval/approval-diff-card.png"
             },
             {
               "id": "approval-diff-scrolled",
               "ok": true,
-              "screen": "f2f9cef65b0e7a0b2260767de6e03b5dc9a293b186a9ffb28233bb8779b056ff",
-              "screenshot": "ad56100d3c56da4f09261e9cc28f60767f61623567f82a03c27c169deb29a68f",
+              "screen": "c8f582fdc0b29e75419106fb0acb8f1874faa79fc217931f7c60355ab544da30",
+              "screenshot": "5713ffd6cb28b34ec55fa3a4453b663c226c83e8cd3268334213903b37f53ddc",
               "file": "fixture/approval/approval-diff-scrolled.png"
             },
             {
               "id": "approval-denied-untouched",
               "ok": true,
-              "screen": "b7ef849f4c0519d648d3adf3f46250eb840c95a4b61f223847895eb2b9446203",
-              "screenshot": "c972b06ec3d710537a9ef1c9b7f1176ded88374d78998121b7cf4f8d1fb142d2",
+              "screen": "acd5114bf25a8438eb24256a3444783cbdcd614ab58735f1848e22b190d4684c",
+              "screenshot": "735d50f088ad7be174422bdc39850d1a2da6f2800c9c608db1479a74764b7cde",
               "file": "fixture/approval/approval-denied-untouched.png"
             },
             {
               "id": "approval-once-applied",
               "ok": true,
-              "screen": "dc03ccbec890c407cebc9461c8af859c2826aebd06e12351a56f643f092946dd",
-              "screenshot": "e45616af31c34e3a0ecaff216828b5bcf99c9d087641c4c9ba6714237c8b2b12",
+              "screen": "750892c0bd6e9b768537eba15317843049b844558a4d0e6b5e658f2ecb218740",
+              "screenshot": "36f70a8456b9ec67d706a8460499a90eb4bb6dbdc71b13b98aba1846e5da93d4",
               "file": "fixture/approval/approval-once-applied.png"
             },
             {
               "id": "approval-always-granted",
               "ok": true,
-              "screen": "7655a2e07c93dc8a5c129c255336ba5a8dd09485fbb91a4626e1ed343257e8ff",
-              "screenshot": "07983a133416c931c516daea754a73325bfb1f8002e0ae6cd08ebc66b6fb58b3",
+              "screen": "8973f84c215971d1ba3fc1d4adee0c7be4b7812e17bf59d3c26e761c582227f1",
+              "screenshot": "05331e45e3a8242cf1f1cd189588bbb4d6121f4a636e78bc752baa4427a903a1",
               "file": "fixture/approval/approval-always-granted.png"
             },
             {
               "id": "approval-granted-no-card",
               "ok": true,
-              "screen": "4c2625ae433655c55078f6ea7cfc9aaaa18c71fcda11cae8ecc4d6038265d612",
-              "screenshot": "6030474caf875e3ece1e28db83950f5f45b8b74040934824eff17958f21fb388",
+              "screen": "81aabf7dabed16714237f439a634553a8082464f99c38bacb316e204d40d35dd",
+              "screenshot": "3ae809b210d238090f5bcd1f9a7c2049c3de732680047b0780c0de8c8b807777",
               "file": "fixture/approval/approval-granted-no-card.png"
             },
             {
               "id": "approval-binary-no-diff",
               "ok": true,
-              "screen": "d98b5a9e9e34108feb72383ffc61f4dcbe7c2f1afdc2386e72dacb295807544c",
-              "screenshot": "2b59ad0eaeb36323e4850c7aff979b0a6ebb145cf821383e4578a975cc60f2aa",
+              "screen": "2a507ad105afa04011c09383fe2064c023e2585f5ff4d16415575480a51b6920",
+              "screenshot": "b880eb4edde59af4abd8f63b818858d7205a46fa411df870e8b3133f8e51a7d0",
               "file": "fixture/approval/approval-binary-no-diff.png"
             },
             {
               "id": "approval-grant-survives-session",
               "ok": true,
-              "screen": "97562a9ed1f151b5706f28cfa4fe03d0481576f26babf0fd81904c81c0e3e9be",
-              "screenshot": "244f699206815aa8a7b4c86f0f201c913195bef0bda17febe892fa8203f685e9",
+              "screen": "5603e1cf8dc80028bf62dd9c983b2bcab5bbdcc6afb3287923e91c70065b9c11",
+              "screenshot": "c19c39dd78eed6b6582bcfb60e0c93bdbea41ea060505accb9eec91360efcc00",
               "file": "fixture/approval/approval-grant-survives-session.png"
             }
           ]
@@ -1280,36 +1280,36 @@
             {
               "id": "tool-call-collapsed",
               "ok": true,
-              "screen": "b878e17cb93ceb5e2a4e47133399ff7ff2564e4d300ef74cbfd4da85b722f425",
-              "screenshot": "23fa4464e6bcab20c2933dd2a5d604f51b3612ae77458b92ae4071fd75973acb",
+              "screen": "c6dfa12fe96ad7776b0f3cee30cc11f908c9df013ef9f7aa3ba78a9a868ed9d2",
+              "screenshot": "7b03699014acb1480d6c16bc4b032178078d3ae92ecc5e4a0791f8518bdb9572",
               "file": "fixture/tool-call/tool-call-collapsed.png"
             },
             {
               "id": "tool-call-expanded",
               "ok": true,
-              "screen": "b878e17cb93ceb5e2a4e47133399ff7ff2564e4d300ef74cbfd4da85b722f425",
-              "screenshot": "23fa4464e6bcab20c2933dd2a5d604f51b3612ae77458b92ae4071fd75973acb",
+              "screen": "c6dfa12fe96ad7776b0f3cee30cc11f908c9df013ef9f7aa3ba78a9a868ed9d2",
+              "screenshot": "7b03699014acb1480d6c16bc4b032178078d3ae92ecc5e4a0791f8518bdb9572",
               "file": "fixture/tool-call/tool-call-expanded.png"
             },
             {
               "id": "tool-cards-collapsed",
               "ok": true,
-              "screen": "e5c14b55507bacc127499fe97f2fb6ab26e777fde1f5c7b8e5035b73e65ced42",
-              "screenshot": "892dc707f93b86f6d973925549daebfb0ca6aab1353f7e268e43e54078417fde",
+              "screen": "5eed1336be999600c4c5d01b0a4a0d87bbc0978352ec298bf23425923b44b56e",
+              "screenshot": "4c40c4156a83fc8b6c47b750c6d70685b52712e4a1ece62dd93f2750a87abbf1",
               "file": "fixture/tool-call/tool-cards-collapsed.png"
             },
             {
               "id": "tool-cards-verbose",
               "ok": true,
-              "screen": "33631f8079ce5da8d255bac7631f1a7bac1f9e9cd8d7a61c7e6b3aa35c5a3186",
-              "screenshot": "f00babc82041e58b43fce7b6e07426b7a334e681ca8e7bf025f1bad202db45e6",
+              "screen": "f2287a347e20c3a8bb8597ce137697ac60836ef6e8a6f3df105844e693c15a5e",
+              "screenshot": "9ec7ce7985eb92d6b44901de6b07523469f3470265f629249182e18381c903a0",
               "file": "fixture/tool-call/tool-cards-verbose.png"
             },
             {
               "id": "tool-cards-verbose-top",
               "ok": true,
-              "screen": "b43201296327207384b34b3e6d91207434cab53e434bd2ebd2eb6a8777f15c97",
-              "screenshot": "323dd6cc796dd44b8cc39d7cd4ad6226d62d64f2641d3c53ebf1503c5f5a97d3",
+              "screen": "1cc7c7bf125ec4558ccac1260907521dd4ac113fe0cc6a0b12ea9978a50461a3",
+              "screenshot": "5e9334678dd62cf6a9a53899f76f41a59515cad2cb91f18f1f28fc489f660a0f",
               "file": "fixture/tool-call/tool-cards-verbose-top.png"
             }
           ]
@@ -1321,22 +1321,22 @@
             {
               "id": "error-run-failed",
               "ok": true,
-              "screen": "047ac8aa9b478d631e38e909a50b05ee4d553ee7dd183c31222b3960d81f96ca",
-              "screenshot": "1e8eed8ed9b76067732223e4ed3ac1dbe802e9031d18154e8524768441f70a02",
+              "screen": "f77b2b5c6a1d192ad0fd7afd0f2281f369c191a1c68846c91170aa8e30ee956d",
+              "screenshot": "9646b9ed60c4dfd5f921958e644a2b1ccf8a4189b76f9c2c4ee430b57c651ea4",
               "file": "fixture/error-state/error-run-failed.png"
             },
             {
               "id": "error-retry-offered",
               "ok": true,
-              "screen": "3f4e1ac2590535f314c7b07f172012dc99284af93e06402512d800432a4360e8",
-              "screenshot": "86bb1981443bd608a680db480138dd2f64ba86083f8553417b498e2c31034091",
+              "screen": "fb6394dc31f784786d2a5793268766022f8b470703e3710bdca052e2cb84a2a6",
+              "screenshot": "1f43eec4527ebf89e19dc202256025c34d7654edd3f2947216389768e538f248",
               "file": "fixture/error-state/error-retry-offered.png"
             },
             {
               "id": "error-retry-recovered",
               "ok": true,
-              "screen": "e73d07cb02e5a9cd9caa6192100fe6396628de6a0452a8f958e40a22516c26a7",
-              "screenshot": "e04e78b9b0fc9479faf3ef1c0b5a039437d6cefdb8b479002ab521d121af74e2",
+              "screen": "e95947cac9916f08a211566f41f14233258b21431f51d8c6413520c217ca3c7e",
+              "screenshot": "a623c4b08969cf2d2b23cbb9032c90c6d6352ffcbe505832a36aa80f1a189672",
               "file": "fixture/error-state/error-retry-recovered.png"
             }
           ]
@@ -1356,77 +1356,77 @@
               "id": "api-key-hidden-prompt",
               "ok": true,
               "screen": "f5db98d73060e6cf263b229b9ab52552eb1430e4c7920deda6b583a153f7d992",
-              "screenshot": "00ed5102efe050efd25477f46c9b62dc6b38769355bc1033514778a486cc6e7d",
+              "screenshot": "b175056b09756854d2e252bd458fee049a2eee2025d39e5835dc420efafc6338",
               "file": "fixture/api-key-sign-in/api-key-hidden-prompt.png"
             },
             {
               "id": "api-key-tui-started",
               "ok": true,
-              "screen": "62152f575dd0bf72b67047a12cc8e6be6601fb67dc0e4e1b00a8f491c78d3a05",
-              "screenshot": "1204f59574efc688140786cdd3c2f3b102004c9dd225f39e08f781e171eb095e",
+              "screen": "b646d2912edad2a8cc8b9708460d39582e8210cebec5a816db78bd7c458eb511",
+              "screenshot": "fc7f7d88a4051c66eb1f296d39cf5489716f50026e62edd10dbf53411f16ba3f",
               "file": "fixture/api-key-sign-in/api-key-tui-started.png"
             },
             {
               "id": "api-key-chat-refused",
               "ok": true,
-              "screen": "9d20bd651b4710449b99b9ea12c5ec6d3671e9b151742020bf08e4ab00e8f4c3",
-              "screenshot": "e15a2f19619dc8f3bfc51bbc85a944a64f578543d5ab39e915a6c93de6be460f",
+              "screen": "10cbd1a6ef67eb4976e2a269cc745f11a9bf81284c4e46ff544e760506a7752d",
+              "screenshot": "e1e316c0373353d7d7f93d261c718c82b471884f8a3176ba50ffabc39a2085d1",
               "file": "fixture/api-key-sign-in/api-key-chat-refused.png"
             },
             {
               "id": "api-key-command-refused",
               "ok": true,
-              "screen": "3ae6319764a2ccf3ec61de9096e7ecc5fbe66ecdf1b1641a11e23583204dbaed",
-              "screenshot": "e06aba9a1b7da81cd46923fa8675b85b9cb5eb4487c50f266288f772ed932a4b",
+              "screen": "09e021ecbd6a2a083ad75d10e26089843859c6ccee29efdc8d1445b62be245d1",
+              "screenshot": "2abcfef2e76ca45ea3f466cc4e9ad3bc11e0dbce70b63d1c3d1449ef457cc8fa",
               "file": "fixture/api-key-sign-in/api-key-command-refused.png"
             },
             {
               "id": "api-key-whoami",
               "ok": true,
-              "screen": "16781e3843c7373ba44962635999b8f6d940d44457ca22b821c93b3e435cb1e3",
-              "screenshot": "ccd209e7e2be4154b5648dcca228897261755be8660fd01741b5f0eb5f956cd3",
+              "screen": "159de64180dd5e2206ec612ee8e3ffeda5094a6a9feec9ced738b98624c98875",
+              "screenshot": "788b86c45e24b5d509fa656a6ba124b1503a8c07f7fc63df408d7ccdf69e00dc",
               "file": "fixture/api-key-sign-in/api-key-whoami.png"
             },
             {
               "id": "api-key-scope-refused",
               "ok": true,
-              "screen": "b6f5fd96da11ca35ad7c8a2104d6812401f12413a5b8856faf80fa28f4f87a56",
-              "screenshot": "1a5277b3ec41f326d0aeef506f4b715259d7c6f7dabf037b6a54b2a3fbb60c96",
+              "screen": "f649d306c6662e1be85090e4606cfa6e6b6bdde8ca6bc47fc501981cfa3d590c",
+              "screenshot": "eca77dbf8361eab4ebab69623e2911bd7b2e19363de75c9b41fa5b51808948af",
               "file": "fixture/api-key-sign-in/api-key-scope-refused.png"
             },
             {
               "id": "api-key-session-restored",
               "ok": true,
-              "screen": "62152f575dd0bf72b67047a12cc8e6be6601fb67dc0e4e1b00a8f491c78d3a05",
-              "screenshot": "1204f59574efc688140786cdd3c2f3b102004c9dd225f39e08f781e171eb095e",
+              "screen": "b646d2912edad2a8cc8b9708460d39582e8210cebec5a816db78bd7c458eb511",
+              "screenshot": "fc7f7d88a4051c66eb1f296d39cf5489716f50026e62edd10dbf53411f16ba3f",
               "file": "fixture/api-key-sign-in/api-key-session-restored.png"
             },
             {
               "id": "api-key-login-picker",
               "ok": true,
-              "screen": "b5b433908f149a624b91e9d7aec7adf08bdbae6ef7e7bc45bdb895ee867f7ff9",
-              "screenshot": "a4173bdae5b2c9b29f37fdc8f7c2c5143c50d56f9d7ba22a9d1debeb5a1b625e",
+              "screen": "c0ee1d1e421aa32385f04b54de4c34e8756d8210c6467b2fffff4ac0df98fd8f",
+              "screenshot": "a7e620a780258c747e54903aae1b2d20a0b4e7e252df09f7d1b9aab895e450bc",
               "file": "fixture/api-key-sign-in/api-key-login-picker.png"
             },
             {
               "id": "api-key-panel-masked",
               "ok": true,
-              "screen": "9233578b7046a56cfd8bd4b86c6ab41d467de0fff13f82251b89029b63f44e30",
-              "screenshot": "4fffc3e2b2637f4451a7edd44373b640115422a38cb1ebda43b58520e9b1929d",
+              "screen": "760230a4391aa4460db52005e730434aabe2b54f3ad8d22f96a18a9999e15194",
+              "screenshot": "5ee6bee11e4aa697c43ab9384ba6eef012b40ad9bd8fba081ce53fab9a40e391",
               "file": "fixture/api-key-sign-in/api-key-panel-masked.png"
             },
             {
               "id": "api-key-revoked-refused",
               "ok": true,
-              "screen": "6c0ed2eb7e41536a15f9c100c9c94d14d2d0358a1431f2377ad43d18c715f324",
-              "screenshot": "5db6ffa74d7f8144d8dbe56d1c181ed898e9fe483d478893551f471d743fe450",
+              "screen": "cb88c3a1922e4c6fa87ac15d0b76d14db461f68ed1f6ecea1dbd4419d7233b5c",
+              "screenshot": "e1a8c31aba5705b3aa20cb4bbd8cbcf753f733cee96ff0d7bf8c69e47bb25a37",
               "file": "fixture/api-key-sign-in/api-key-revoked-refused.png"
             },
             {
               "id": "api-key-rotated",
               "ok": true,
-              "screen": "938752adb3f9229e4aad0422fe076c1d101117dca46e28355d04b72a52c54e23",
-              "screenshot": "47c72d397662c9e8f3f46c4e9161333d10ef953ebc9ddd770e1081bf20add0f7",
+              "screen": "8492ae84fd0bd85e680e9c5d950f83bc496691197b2fd6c6a5b1807aaa035232",
+              "screenshot": "39d93e12968e57f2fbcf512b8d23b07e8a0def64c015054cd27bbdb2e481fb95",
               "file": "fixture/api-key-sign-in/api-key-rotated.png"
             }
           ]
@@ -1438,43 +1438,43 @@
             {
               "id": "settings-editor-mode-choices",
               "ok": true,
-              "screen": "42c567179c37f7d510aadd924c1634485fee710e7e16ca4a127faa25117517e8",
-              "screenshot": "c63ea18fac742a0f8c75349dd3befad3324245f259128fcb95104d75a69647ae",
+              "screen": "fc4d11827944799afd7877699004f76ae7242e0fff667d891c05859bb1604add",
+              "screenshot": "72e23aeada614c79f8245ac7ced97cc48eab7b389f7c0f7f2443e41d441f4dd9",
               "file": "fixture/settings/settings-editor-mode-choices.png"
             },
             {
               "id": "vim-normal-mode",
               "ok": true,
-              "screen": "e21b9f0687a48fe7e7e21c2a09516e7e98c571e9e3e6c4ba16549f934c86986e",
-              "screenshot": "02e3d70ed1d8e5e918fd3441a8e357c6cd6598dccaa63b9b5c0f985552a95a34",
+              "screen": "bc6b1de6bcdf8d8b0dadee9411f6544d1164cb08971057c5ce791b9d82cb9aa5",
+              "screenshot": "7694d48b81a22b4753c5e68730beeff8a4958bb90d7993a76cb2654985494267",
               "file": "fixture/settings/vim-normal-mode.png"
             },
             {
               "id": "vim-insert-mode",
               "ok": true,
-              "screen": "96689323f4e642d7f82ba8717c2d460a2250c93d2bc2fe4b6e1f9af69ae7c786",
-              "screenshot": "d989b4a2bd7f94982a47a6e1ddcfd5f575889b5cf841c284ad858b74a7bc9b11",
+              "screen": "0ec43f7a2c2e7912176315db75ae2a0c346237a3ec4cbaf1f9666052f5448fe4",
+              "screenshot": "c4a3ec4c824ceaede3dbfca92bfac5e973141f64c1f0b1ec029bd8780e1436d1",
               "file": "fixture/settings/vim-insert-mode.png"
             },
             {
               "id": "header-scrollable-at-bottom",
               "ok": true,
               "screen": "c40b8b052f568627b44c876c1b1c6547f9b8d014dedbc4eef2d7f1053c93fd7e",
-              "screenshot": "fbf83e672f22bd71fa1183f16989519f1d1b9309d67d60770d8afd1284574c7f",
+              "screenshot": "2fe340cf23d8621561c12ab6023514f5b8daabcaad32a29247d728496c26d76e",
               "file": "fixture/settings/header-scrollable-at-bottom.png"
             },
             {
               "id": "header-scrollable-at-top",
               "ok": true,
-              "screen": "4d23c57acbd2ae09cd143ed61cc04d99db621628c9e08a2272428c737fae60d4",
-              "screenshot": "390ad9802986c8b1a1d7761608acf4b491fc3607c6f6c42c99b0b072eb251c93",
+              "screen": "703e5e813affac95ee39ca14b8f986cdfd8df348831aab98cca1d786acba0267",
+              "screenshot": "17924da9ad7cbb146e0d551119b8847ddeb65d162c7d4e860d5729103029cd5e",
               "file": "fixture/settings/header-scrollable-at-top.png"
             },
             {
               "id": "settings-persisted",
               "ok": true,
-              "screen": "5bbdfb0707a1c36194dd5323ed2e893c11665cb4859aec9540dab12df637ec01",
-              "screenshot": "583d72693a5b374dcc85ded96c7b6f370f4bd15687c3c475bd47bd6e0db4f86f",
+              "screen": "156b5c577f5cfb0af2ee12f4e54a1733e621563c8a480ef263ac888f5d81482e",
+              "screenshot": "dc2b851369755bf9c65e7a45d252d22e37d527bd242361a237c9e1614302d032",
               "file": "fixture/settings/settings-persisted.png"
             }
           ]
@@ -1486,22 +1486,22 @@
             {
               "id": "exit-resume-hint",
               "ok": true,
-              "screen": "4980dbee2c30b7e8535f7482d6e03284901726c7adf88440c8f0fa7baa21f960",
-              "screenshot": "e68a8a5ab0e39cb2a2929a2975441ee6579ad399d58837e82d5f4d2c37f0c9b3",
+              "screen": "6810dd29b15acfd0c8ebcc588f3e52e9b54851323bd6206f38e04b417d47f5c8",
+              "screenshot": "63d9d0d4feb19c6e601e856c7b2c4a45bf2fd0731a70e3304c13352020189126",
               "file": "fixture/resume/exit-resume-hint.png"
             },
             {
               "id": "exit-resume-resumed",
               "ok": true,
-              "screen": "9a3088e50d660b675265651f58eed11b1275f3455648814b421f60318b86754e",
-              "screenshot": "7cfad70c9ade867f07ec7d39845d003ea4b30d844a2baf46e83f591725a36a15",
+              "screen": "1d2337a4c683c361e27d2ead58cf39571cb34763d03281f0d94951f26426edd4",
+              "screenshot": "0eae069be81fcf4e625ad82853962bab0027d3ab7ad8f84f845fa4c322d24df1",
               "file": "fixture/resume/exit-resume-resumed.png"
             },
             {
               "id": "resume-prior-session",
               "ok": true,
-              "screen": "f3155c1b11ed26072bc5d1af869503407d55c5e8e37ff4ce65ac60fd7c0f9010",
-              "screenshot": "326803e674ddcc0657f535ace8a70425348cb1ec7ca406ccd737e549d8f596e1",
+              "screen": "366ae093ec4cb74fdb1fac5759ea1c3b44f460572730bd1ab2186da4c8c974da",
+              "screenshot": "fc294d24a556b05455029368221416bda3e8de46e9e39cdfa63b9c7d014d3257",
               "file": "fixture/resume/resume-prior-session.png"
             }
           ]
@@ -1511,7 +1511,7 @@
     }
   ],
   "ok": true,
-  "startedAt": "2026-12-24T06:10:53.028Z",
-  "durationMs": 438883,
-  "digest": "26891ae2c3951a8c9773181f5cdfc961fb39651a892dd010109e999765427efc"
+  "startedAt": "2026-12-24T10:32:21.595Z",
+  "durationMs": 440389,
+  "digest": "2b7a83eb8d50f716cb07799d720c55162b61c85e50a2d5b81c812dd8fe02765b"
 }
