@@ -2,14 +2,14 @@
   "schema": 1,
   "bundle": {
     "file": "chainabit.cjs",
-    "sha256": "d2f29703b1bf453739c6bf5dbf1da976e1f9ca49f38f9ec1919a1cdb01ac7806"
+    "sha256": "177fdf9352236c734681db1fdb5367ce4b8fdb12f57b868e25879775589ecfb3"
   },
   "apiSource": {
-    "sha": "2a4447c44104586db48491c20181b1a9c63f1270",
+    "sha": "df8e49f65ebf08b3f31033c0a4b586fd21245e1b",
     "dirty": false
   },
   "cliApiProtocol": {
-    "speaks": 32,
+    "speaks": 33,
     "requires": 1,
     "digests": {
       "1": "fdffb81582d535f625cf30e43fd01d2ab3fa12c1da5e6a9a0782c039473e88c0",
@@ -43,7 +43,8 @@
       "29": "b4bbb99cbe874d2585b351f27b0e56e1676eeefe41fd5179473fc04342fae0b4",
       "30": "a19ed948ea6edd81134478d54d855fc16ef840c1a57b3f8fecd845a2b6b19fff",
       "31": "845a0005ca02db23ccea9e3b13d5e78d6b485bb3ef904dbf03973ba0cfa50163",
-      "32": "b1c268130ad34283150358459e8fee9daad648020ae29f404e3d68db6952ca4a"
+      "32": "b1c268130ad34283150358459e8fee9daad648020ae29f404e3d68db6952ca4a",
+      "33": "79f52ca2d38fac8dabb9ac171a9e6b5736368e3e32744734cfb56fd9a50b5cd4"
     }
   }
 }
